@@ -28,4 +28,4 @@ include = ["backend*"]
 exclude = ["frontend*", "public*", "tests*"]
 
 [tool.vercel]
-entrypoint = "backend.app:app"
+entrypoint = "backend.vercel_entry:app"
