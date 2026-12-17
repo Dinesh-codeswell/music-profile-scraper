@@ -7,7 +7,7 @@ name = "artist-import-studio"
 version = "1.0.0"
 description = "Artist Import Studio — Spotify & Apple Music scraper and EPK preview dashboard"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",
     "uvicorn>=0.30.0",
@@ -17,7 +17,7 @@ dependencies = [
     "python-multipart>=0.0.9",
     "ddgs>=9.1.0",  # metasearch layer behind artist discovery (DDGS)
     "dnspython>=2.6.0",  # MX record checks in backend/email_verifier.py
-    "facebook-pages-scraper>=0.3.0",
+    "facebook-pages-scraper>=0.0.7",  # PyPI latest is 0.0.9; requires Python >=3.11
     "selectolax<1.0",  # HARD PIN — selectolax>=1.0 removed the Modest backend this lib imports
     "curl_cffi>=0.7",  # TLS browser impersonation, also required by the vendored Instagram scraper
 ]
