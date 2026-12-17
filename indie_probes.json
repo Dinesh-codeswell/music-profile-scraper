@@ -1,0 +1,344 @@
+[
+  {
+    "name": "musicbrainz tag=indie",
+    "ok": false,
+    "payload": {
+      "count": null,
+      "sample": []
+    },
+    "duration_s": 0.623,
+    "note": "HTTP 503"
+  },
+  {
+    "name": "musicbrainz tag=indie folk",
+    "ok": false,
+    "payload": {
+      "count": null,
+      "sample": []
+    },
+    "duration_s": 4.591,
+    "note": "HTTP 503"
+  },
+  {
+    "name": "musicbrainz tag=desi hip hop",
+    "ok": false,
+    "payload": {
+      "count": null,
+      "sample": []
+    },
+    "duration_s": 0.515,
+    "note": "HTTP 503"
+  },
+  {
+    "name": "musicbrainz tag=indie pop",
+    "ok": true,
+    "payload": {
+      "count": 24,
+      "sample": [
+        {
+          "name": "Vishal Mishra",
+          "disambiguation": null,
+          "tags": [
+            "indie pop"
+          ]
+        },
+        {
+          "name": "Vilen",
+          "disambiguation": null,
+          "tags": [
+            "indie pop"
+          ]
+        },
+        {
+          "name": "Peter Cat Recording Co.",
+          "disambiguation": null,
+          "tags": [
+            "indian jazz fusion",
+            "indie pop",
+            "jazz pop"
+          ]
+        },
+        {
+          "name": "The Yellow Diary",
+          "disambiguation": null,
+          "tags": [
+            "pop",
+            "indie pop"
+          ]
+        },
+        {
+          "name": "Aditya Jagdhane",
+          "disambiguation": "Indian Musician",
+          "tags": [
+            "indie pop",
+            "independent music"
+          ]
+        },
+        {
+          "name": "Bevin Ashly",
+          "disambiguation": null,
+          "tags": [
+            "pop",
+            "indie pop"
+          ]
+        },
+        {
+          "name": "Hardik Tongia",
+          "disambiguation": "Indian indie, pop and hip-hop artist",
+          "tags": [
+            "pop",
+            "indie pop",
+            "indian pop"
+          ]
+        },
+        {
+          "name": "Musidk",
+          "disambiguation": "I",
+          "tags": [
+            "singer-songwriter",
+            "indie pop"
+          ]
+        }
+      ]
+    },
+    "duration_s": 0.568,
+    "note": "HTTP 200"
+  },
+  {
+    "name": "wikidata emerging (no enwiki article)",
+    "ok": true,
+    "payload": {
+      "count": 25,
+      "sample": [
+        {
+          "name": "Adi Agashé",
+          "instagram": "AdiAgashe10",
+          "website": "https://adiagashe.com/"
+        },
+        {
+          "name": "Janmeet Infinity",
+          "instagram": "janmeetinfinity",
+          "website": "http://janmeet.com/"
+        },
+        {
+          "name": "Sreyash Sarkar",
+          "instagram": "SarkarSreyash",
+          "website": "http://sreysarkar.weebly.com/"
+        },
+        {
+          "name": "Kishore Raj Narayan Patar",
+          "instagram": "thekrnp",
+          "website": null
+        },
+        {
+          "name": "Q105725721",
+          "instagram": "m_s_anosh",
+          "website": null
+        },
+        {
+          "name": "Artihkh",
+          "instagram": "artihkh",
+          "website": "https://www.artihkh.com/"
+        },
+        {
+          "name": "Rupa Biswas",
+          "instagram": "rupasenbiswas1",
+          "website": null
+        },
+        {
+          "name": "Sajith Thomas",
+          "instagram": "isajiththomas",
+          "website": "https://isajith.wordpress.com"
+        },
+        {
+          "name": "Nithish",
+          "instagram": "Nithish12k",
+          "website": null
+        },
+        {
+          "name": "Maroti Korwate",
+          "instagram": "marotikorwate",
+          "website": "https://www.marotikorwate.in"
+        },
+        {
+          "name": "Hsevras Edrok",
+          "instagram": "hsevrasedrok",
+          "website": "https://hsevrasedrok.com"
+        },
+        {
+          "name": "Amala Shaji",
+          "instagram": "_amalashaji",
+          "website": null
+        }
+      ]
+    },
+    "duration_s": 19.335,
+    "note": "HTTP 200"
+  },
+  {
+    "name": "bluesky q=indie musician india",
+    "ok": true,
+    "payload": {
+      "count": 8,
+      "sample": [
+        {
+          "handle": "itch.io",
+          "name": "itch.io",
+          "bio": "Open indie game marketplace and DIY game jam host\n\n📢 You can use your itchio URL as your Bluesky username, check here: https://itch.io/user/"
+        },
+        {
+          "handle": "maxwellfrost.bsky.social",
+          "name": "Maxwell Frost",
+          "bio": "Organizer, Musician, Floridian, and Congressman (FL10).\n\nhttps://linktr.ee/maxwellfrostfl"
+        },
+        {
+          "handle": "dworkin.bsky.social",
+          "name": "Scott Dworkin",
+          "bio": "Dworkin Report. Journalist. Investigator. Author. Musician. https://www.dworkinsubstack.com/"
+        },
+        {
+          "handle": "everydaylouie.bsky.social",
+          "name": "Louie Zong",
+          "bio": "musician/illustrator/animator/etc.\n\nhttps://www.louiezong.com"
+        },
+        {
+          "handle": "glitchprod.com",
+          "name": "GLITCH",
+          "bio": "Indie animation studio making fun, colorful shows with occasional violence and existential breakdowns :D | business@glitchprod.com"
+        },
+        {
+          "handle": "pickardje.bsky.social",
+          "name": "Jim Pickard",
+          "bio": "Deputy political editor, Financial Times. Also amateur iphone photographer and some-time musician."
+        }
+      ]
+    },
+    "duration_s": 0.683,
+    "note": "HTTP 200"
+  },
+  {
+    "name": "bluesky q=independent artist",
+    "ok": true,
+    "payload": {
+      "count": 8,
+      "sample": [
+        {
+          "handle": "zandroworks.bsky.social",
+          "name": "Zandro (Independent Narrative Artist)",
+          "bio": "Instructor at Grand Canyon University. SCAD 2021 Graduate. MFA in Animation. Seeking to Enrich the world with masterful graphic novels and e"
+        },
+        {
+          "handle": "tyetown.bsky.social",
+          "name": "Tye Town | Independent Artist 🎙️",
+          "bio": "NYC 🎙️\nClick to Stream ⤵️\nffm.bio/tyetown"
+        },
+        {
+          "handle": "karenjohana.bsky.social",
+          "name": "Karen Johana | 3D Artist | Independent Filmmaker",
+          "bio": "Queer Artist | Based in SoCal | wearing many hats\n\nPortfolio: karenjohana.art\n\nQueer Women of Color Media Arts Project qwocmap.org"
+        },
+        {
+          "handle": "backingindiemusic.bsky.social",
+          "name": "Backing Independent Music Artists",
+          "bio": ""
+        },
+        {
+          "handle": "1fal.bsky.social",
+          "name": "FaL | Independent Artist 🎙️",
+          "bio": "Upcoming Artist Out Of Dallas🙌🏾\nInstagram: theofficialfal\nFanbase: TheOfficalFaL\nFollow me and I will follow back.\nYouTube link.. https://li"
+        },
+        {
+          "handle": "independentartist.bsky.social",
+          "name": "Indie | Indigane",
+          "bio": "she/they (she preferred) | minor (17) | struggling with ocd but we living :) | i like robot girls a lot | artist & roblox modeller"
+        }
+      ]
+    },
+    "duration_s": 0.666,
+    "note": "HTTP 200"
+  },
+  {
+    "name": "bluesky q=desi indie",
+    "ok": true,
+    "payload": {
+      "count": 8,
+      "sample": [
+        {
+          "handle": "itch.io",
+          "name": "itch.io",
+          "bio": "Open indie game marketplace and DIY game jam host\n\n📢 You can use your itchio URL as your Bluesky username, check here: https://itch.io/user/"
+        },
+        {
+          "handle": "glitchprod.com",
+          "name": "GLITCH",
+          "bio": "Indie animation studio making fun, colorful shows with occasional violence and existential breakdowns :D | business@glitchprod.com"
+        },
+        {
+          "handle": "taliajane.bsky.social",
+          "name": "talia jane",
+          "bio": "indie reporter (@taliaotg on hellsite) • support: patreon.com/taliajane • tips: taliajane@protonmail.com 💸: paypal.me/taliajane 🌻 be good; i"
+        },
+        {
+          "handle": "indiegameawards.gg",
+          "name": "The Indie Game Awards",
+          "bio": "The IGAs is an annual awards ceremony celebrating the indie scene where developers take center stage.\n\n🗓️ December 2026\n🔗 www.indiegameaward"
+        },
+        {
+          "handle": "kanaratron.bsky.social",
+          "name": "Alex Kanaris-Sotiriou",
+          "bio": "Indie Developer/Director @ Polygon Treehouse (Mythwrecked & Röki) • BAFTA Breakthrough 2021 • BAFTA Games & The Game Awards nominee  • 2 x B"
+        },
+        {
+          "handle": "sixoneindie.com",
+          "name": "Six One Indie",
+          "bio": "Approachable showcases and means of visibility for indie developers.\n\n📺 Showcase | May 21st, 2026\n🛠️ Demo Days | July 31st - August 7th\n\n🐦 w"
+        }
+      ]
+    },
+    "duration_s": 0.681,
+    "note": "HTTP 200"
+  },
+  {
+    "name": "popularity ceiling (giant vs mid vs emerging)",
+    "ok": true,
+    "payload": [
+      {
+        "name": "A.R. Rahman",
+        "spotify_monthly_listeners": 45538731,
+        "spotify_followers": 86425542,
+        "spotify_world_rank": 84,
+        "deezer_nb_fan": 284827
+      },
+      {
+        "name": "Prateek Kuhad",
+        "spotify_monthly_listeners": 2489573,
+        "spotify_followers": 1178694,
+        "spotify_world_rank": null,
+        "deezer_nb_fan": 3484
+      },
+      {
+        "name": "When Chai Met Toast",
+        "spotify_monthly_listeners": 229677,
+        "spotify_followers": 401437,
+        "spotify_world_rank": null,
+        "deezer_nb_fan": 543
+      },
+      {
+        "name": "Ritviz",
+        "spotify_monthly_listeners": 1135379,
+        "spotify_followers": 1359928,
+        "spotify_world_rank": null,
+        "deezer_nb_fan": 3166
+      },
+      {
+        "name": "Taba Chake",
+        "spotify_monthly_listeners": 255387,
+        "spotify_followers": 168861,
+        "spotify_world_rank": null,
+        "deezer_nb_fan": 608
+      }
+    ],
+    "duration_s": 0.0,
+    "note": "Use monthly_listeners / nb_fan ceiling to drop giants."
+  }
+]

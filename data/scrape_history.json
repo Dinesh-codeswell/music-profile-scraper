@@ -1,0 +1,3595 @@
+{
+  "version": 1,
+  "scraped": {
+    "spotify:7FvX2e6CgYllzgZ9uempWF": {
+      "name": "Karun",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7FvX2e6CgYllzgZ9uempWF",
+      "emails": [
+        "ayush@acrossartists.com"
+      ],
+      "scraped_at": "2026-11-17T11:52:59.609147+00:00"
+    },
+    "spotify:3iGthn6RykA9JUHnilAIr0": {
+      "name": "Krynoze",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3iGthn6RykA9JUHnilAIr0",
+      "emails": [
+        "ronakojha10@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:53:11.781507+00:00"
+    },
+    "spotify:7COP1HCvVq1cIpZcLQYoNe": {
+      "name": "Bedroom",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7COP1HCvVq1cIpZcLQYoNe",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:53:24.501176+00:00"
+    },
+    "spotify:0wcen0V8FgQu6xYupnZMbB": {
+      "name": "softy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0wcen0V8FgQu6xYupnZMbB",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:53:36.949807+00:00"
+    },
+    "spotify:6QXtidyXX0uGggafrYdktx": {
+      "name": "Alessi Rose",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6QXtidyXX0uGggafrYdktx",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:53:52.245038+00:00"
+    },
+    "spotify:1eDIWVJt7ZWKsrXw5WVNsN": {
+      "name": "Lofi Girl",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1eDIWVJt7ZWKsrXw5WVNsN",
+      "emails": [
+        "contact@chilledcow.com",
+        "contact@lofigirl.com"
+      ],
+      "scraped_at": "2026-11-17T11:54:08.496277+00:00"
+    },
+    "spotify:24gClotFFIb7genYn5C3OU": {
+      "name": "Amistat",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/24gClotFFIb7genYn5C3OU",
+      "emails": [
+        "info@amistatmusic.com"
+      ],
+      "scraped_at": "2026-11-17T11:54:30.858001+00:00"
+    },
+    "spotify:6abfAcMcC3hYJcaxzLeiCW": {
+      "name": "All India Radio",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6abfAcMcC3hYJcaxzLeiCW",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:54:47.731459+00:00"
+    },
+    "spotify:5LAR3fyRELNNXHIfnptaXF": {
+      "name": "Hruday",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5LAR3fyRELNNXHIfnptaXF",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:54:52.439599+00:00"
+    },
+    "spotify:29S4JzoFUP1MCyMgKd83zM": {
+      "name": "Saaheal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/29S4JzoFUP1MCyMgKd83zM",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:55:05.654654+00:00"
+    },
+    "spotify:7st82DZof2QDfmIZPTgr7r": {
+      "name": "Saahel",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7st82DZof2QDfmIZPTgr7r",
+      "emails": [
+        "saahel@representmgmt.in"
+      ],
+      "scraped_at": "2026-11-17T11:55:15.498261+00:00"
+    },
+    "spotify:6apoblmJQDRAiesOMJCq2e": {
+      "name": "Naked",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6apoblmJQDRAiesOMJCq2e",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:55:18.713066+00:00"
+    },
+    "spotify:0tC995Rfn9k2l7nqgCZsV7": {
+      "name": "Prateek Kuhad",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7",
+      "emails": [
+        "prateekkuhadteam@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:55:38.467002+00:00"
+    },
+    "spotify:4gdMJYnopf2nEUcanAwstx": {
+      "name": "Anuv Jain",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:55:55.923804+00:00"
+    },
+    "spotify:008PpLcKUtVXle6JSwkq3I": {
+      "name": "Emiway Bantai",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/008PpLcKUtVXle6JSwkq3I",
+      "emails": [
+        "imailemiway@gmail.com",
+        "bantaimerchandise@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:56:11.287128+00:00"
+    },
+    "spotify:5Ab69WpTQesTlsfYMthZLx": {
+      "name": "Mumbai's Finest",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5Ab69WpTQesTlsfYMthZLx",
+      "emails": [
+        "mumbaisfinest@gmail.com",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:56:35.675477+00:00"
+    },
+    "spotify:7o7doCwqft91WC690aglWC": {
+      "name": "Sanam",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7o7doCwqft91WC690aglWC",
+      "emails": [
+        "wearesanam@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:56:52.989039+00:00"
+    },
+    "spotify:7M5TPROQoDDV7uC1srSp3Z": {
+      "name": "Delhi Sultanate",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7M5TPROQoDDV7uC1srSp3Z",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:56:56.379065+00:00"
+    },
+    "spotify:56uhy4QIapl87ojDRRz92a": {
+      "name": "Bangalore Choir",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/56uhy4QIapl87ojDRRz92a",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:57:05.545572+00:00"
+    },
+    "spotify:3MsxNLVtDVGxjEaxgKAoi0": {
+      "name": "Reble",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3MsxNLVtDVGxjEaxgKAoi0",
+      "emails": [
+        "reblemgmt@gmail.com",
+        "rebledaya@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:57:19.124419+00:00"
+    },
+    "spotify:5NHm4TU5Twz7owibYxJfFU": {
+      "name": "King",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5NHm4TU5Twz7owibYxJfFU",
+      "emails": [
+        "info@mvmlondon.in"
+      ],
+      "scraped_at": "2026-11-17T11:57:37.755801+00:00"
+    },
+    "spotify:40QunKiugiqfkkPVlt83yA": {
+      "name": "SHANT",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/40QunKiugiqfkkPVlt83yA",
+      "emails": [
+        "shantyjonydichina@gmail.com"
+      ],
+      "scraped_at": "2026-11-17T11:58:05.475412+00:00"
+    },
+    "spotify:2rN8LHqK4TBI7y3d9POvJb": {
+      "name": "Dhanda Nyoliwala",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2rN8LHqK4TBI7y3d9POvJb",
+      "emails": [
+        "info@dhandanyoliwala.co"
+      ],
+      "scraped_at": "2026-11-17T11:58:11.877285+00:00"
+    },
+    "spotify:4vrLrIqLlSjPBMIgbHGe1y": {
+      "name": "Sidhu Moose Wala",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4vrLrIqLlSjPBMIgbHGe1y",
+      "emails": [
+        "info@sidhumoosewala.net",
+        "claims@allianz-assistance.ca",
+        "customer.help@ticketmaster.com.au"
+      ],
+      "scraped_at": "2026-11-17T11:58:37.059253+00:00"
+    },
+    "spotify:6DARBhWbfcS9E4yJzcliqQ": {
+      "name": "Karan Aujla",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:58:52.327565+00:00"
+    },
+    "instagram:kavyalimaye17": {
+      "name": "Kavya Limaye",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/kavyalimaye17/",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:59:37.256689+00:00"
+    },
+    "instagram:this.is.gini": {
+      "name": "gini",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/this.is.gini/",
+      "emails": [
+        "gini@firstwav.com"
+      ],
+      "scraped_at": "2026-11-17T11:59:39.360392+00:00"
+    },
+    "instagram:samicamusic": {
+      "name": "Samica",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/samicamusic/",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:59:41.758958+00:00"
+    },
+    "instagram:delhiindieproject": {
+      "name": "Delhi Indie Project",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/delhiindieproject/",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:59:44.906275+00:00"
+    },
+    "instagram:rishabsmusic": {
+      "name": "Rishab Rikhiram Sharma",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/rishabsmusic/",
+      "emails": [
+        "team@rishabsharma.com"
+      ],
+      "scraped_at": "2026-11-17T11:59:47.184444+00:00"
+    },
+    "instagram:nikhar_juneja": {
+      "name": "Nikhar Juneja",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/nikhar_juneja/",
+      "emails": [
+        "info@nikharjuneja.com"
+      ],
+      "scraped_at": "2026-11-17T11:59:49.895642+00:00"
+    },
+    "instagram:sunidhichauhan5": {
+      "name": "Sunidhi Chauhan",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/sunidhichauhan5/",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:59:52.446286+00:00"
+    },
+    "instagram:sagarthesoul": {
+      "name": "Sagar Bhatia",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/sagarthesoul/",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:59:55.001934+00:00"
+    },
+    "instagram:officialpiyushmishra": {
+      "name": "Piyush Mishra",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/officialpiyushmishra/",
+      "emails": [],
+      "scraped_at": "2026-11-17T11:59:57.904295+00:00"
+    },
+    "bandcamp:allindiaradio": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://allindiaradio.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:30.056902+00:00"
+    },
+    "bandcamp:emerwrutes": {
+      "name": "Bringer of Apocalypse",
+      "platform": "bandcamp",
+      "url": "https://emerwrutes.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:31.057850+00:00"
+    },
+    "bandcamp:allowsmusic": {
+      "name": "Roshni hi Roshni hai, by Allows Music, Shruti Shrivastava",
+      "platform": "bandcamp",
+      "url": "https://allowsmusic.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:32.058825+00:00"
+    },
+    "bandcamp:djravish": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://djravish.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:33.059796+00:00"
+    },
+    "bandcamp:nayarcollective": {
+      "name": "Lullaby",
+      "platform": "bandcamp",
+      "url": "https://nayarcollective.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:34.060632+00:00"
+    },
+    "bandcamp:prateekkuhad": {
+      "name": "Voh",
+      "platform": "bandcamp",
+      "url": "https://prateekkuhad.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:35.061842+00:00"
+    },
+    "bandcamp:yegmusic": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://yegmusic.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:36.062370+00:00"
+    },
+    "bandcamp:nitinshaavi": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://nitinshaavi.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:37.063268+00:00"
+    },
+    "bandcamp:afterhours": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://afterhours.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:38.064317+00:00"
+    },
+    "bandcamp:allhornedanimals": {
+      "name": "Bone of Contention",
+      "platform": "bandcamp",
+      "url": "https://allhornedanimals.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:39.065160+00:00"
+    },
+    "bandcamp:gutslit": {
+      "name": "Amputheatre (Brutal Death/Grind)",
+      "platform": "bandcamp",
+      "url": "https://gutslit.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:40.065585+00:00"
+    },
+    "bandcamp:transcendingobscurity": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://transcendingobscurity.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:41.066598+00:00"
+    },
+    "bandcamp:killerp966": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://killerp966.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:42.069043+00:00"
+    },
+    "bandcamp:kinesisofficial": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://kinesisofficial.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:43.069983+00:00"
+    },
+    "bandcamp:thekoniacnet": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://thekoniacnet.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:44.070614+00:00"
+    },
+    "bandcamp:eccentricpendulum": {
+      "name": "Perspectiva Invertalis",
+      "platform": "bandcamp",
+      "url": "https://eccentricpendulum.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-17T12:02:45.071122+00:00"
+    },
+    "bandcamp:yurivictoria": {
+      "name": "Stuck with me",
+      "platform": "bandcamp",
+      "url": "https://yurivictoria.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T01:28:11.396372+00:00"
+    },
+    "bandcamp:mohinidey": {
+      "name": "THE DEY WAY",
+      "platform": "bandcamp",
+      "url": "https://mohinidey.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T01:28:11.397318+00:00"
+    },
+    "bandcamp:bollywoodbrassband": {
+      "name": "Carnatic Suite: A Day In Bangalore",
+      "platform": "bandcamp",
+      "url": "https://bollywoodbrassband.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T01:28:11.397960+00:00"
+    },
+    "spotify:5HcunTidTUrOaf8V0iJcvl": {
+      "name": "Nusrat Fateh Ali Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl",
+      "emails": [],
+      "scraped_at": "2026-11-18T01:49:22.099540+00:00"
+    },
+    "spotify:66VUlJ41NQs9bRTflM4eGA": {
+      "name": "Agnee",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/66VUlJ41NQs9bRTflM4eGA",
+      "emails": [
+        "mohan@agneelive.com",
+        "support@push.fm"
+      ],
+      "scraped_at": "2026-11-18T01:49:44.592028+00:00"
+    },
+    "spotify:04hYGGSjYtLekuuJXEGrIl": {
+      "name": "When Chai Met Toast",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/04hYGGSjYtLekuuJXEGrIl",
+      "emails": [
+        "richq@midnightmango.co.uk",
+        "twindish@teamwass.com",
+        "whenchaimettoast@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T01:50:10.644306+00:00"
+    },
+    "spotify:4DHXXUP4qza7DacDKVT23G": {
+      "name": "Agam",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4DHXXUP4qza7DacDKVT23G",
+      "emails": [
+        "agamtheband@gmail.com",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T01:50:48.545175+00:00"
+    },
+    "spotify:4rgw8A5vcYinpZLDKHrEdV": {
+      "name": "Satinder Sartaaj",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4rgw8A5vcYinpZLDKHrEdV",
+      "emails": [],
+      "scraped_at": "2026-11-18T01:51:12.361962+00:00"
+    },
+    "spotify:7iEUKVcv42PUcIS696yadB": {
+      "name": "Nazz",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7iEUKVcv42PUcIS696yadB",
+      "emails": [
+        "dealwithnazz@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T01:51:32.653109+00:00"
+    },
+    "spotify:7hI0IRD66iykVpXiieNRbe": {
+      "name": "Sez on the Beat",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7hI0IRD66iykVpXiieNRbe",
+      "emails": [
+        "hello@wethemvmnt.com",
+        "sezonthebeat@gmail.com",
+        "sezonthebeatbiz@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T01:51:53.728103+00:00"
+    },
+    "spotify:2QflLKBdw8HuzSNVCuIFE3": {
+      "name": "Ajitesh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2QflLKBdw8HuzSNVCuIFE3",
+      "emails": [],
+      "scraped_at": "2026-11-18T01:51:57.807350+00:00"
+    },
+    "spotify:7Gf3LSwa5hh8Cjo60WhVjC": {
+      "name": "India.Arie",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7Gf3LSwa5hh8Cjo60WhVjC",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:09:55.655725+00:00"
+    },
+    "spotify:72mOygqSqfOoHLiiL9s7ig": {
+      "name": "Rumii",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/72mOygqSqfOoHLiiL9s7ig",
+      "emails": [
+        "aslirumii@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T04:10:14.474864+00:00"
+    },
+    "spotify:1BYjhAClGpBTLZfics0VRZ": {
+      "name": "Aastha Gill",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1BYjhAClGpBTLZfics0VRZ",
+      "emails": [
+        "business@raagexperience.com"
+      ],
+      "scraped_at": "2026-11-18T04:40:17.893071+00:00"
+    },
+    "spotify:1qAdkJbLIPX8QCtNh6EJMh": {
+      "name": "10A",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1qAdkJbLIPX8QCtNh6EJMh",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:40:29.081944+00:00"
+    },
+    "instagram:avialofficial": {
+      "name": "Avial",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/avialofficial/",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:40:57.919245+00:00"
+    },
+    "instagram:mohammad.faiz_official": {
+      "name": "Mohammad Faiz",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/mohammad.faiz_official/",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:41:08.985888+00:00"
+    },
+    "instagram:officialnagarevaibhav": {
+      "name": "Vaibhav Nagare",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/officialnagarevaibhav/",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:41:21.088428+00:00"
+    },
+    "instagram:just.avinashgupta": {
+      "name": "Avinash Gupta",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/just.avinashgupta/",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:41:32.302769+00:00"
+    },
+    "spotify:72beYOeW2sb2yfcS4JsRvb": {
+      "name": "Ritviz",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/72beYOeW2sb2yfcS4JsRvb",
+      "emails": [
+        "info@undertheradar.in",
+        "rahul@undertheradar.in",
+        "support@beatport.com"
+      ],
+      "scraped_at": "2026-11-18T04:58:24.507660+00:00"
+    },
+    "spotify:1MPZNrquXblzv9Oc2TyhzG": {
+      "name": "India Love",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1MPZNrquXblzv9Oc2TyhzG",
+      "emails": [
+        "support@fanfix.io",
+        "talent@fanfix.io"
+      ],
+      "scraped_at": "2026-11-18T04:58:39.127261+00:00"
+    },
+    "spotify:7sIGEYfllS5VN2Fj0QCtX4": {
+      "name": "dox",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7sIGEYfllS5VN2Fj0QCtX4",
+      "emails": [],
+      "scraped_at": "2026-11-18T04:58:54.863136+00:00"
+    },
+    "bandcamp:pcrc": {
+      "name": "Bismillah",
+      "platform": "bandcamp",
+      "url": "https://pcrc.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:23:20.398931+00:00"
+    },
+    "bandcamp:thesoundchalkmakes": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://thesoundchalkmakes.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:23:23.047790+00:00"
+    },
+    "bandcamp:squidlord28": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://squidlord28.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:23:24.933513+00:00"
+    },
+    "bandcamp:jayhaan": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://jayhaan.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:23:26.693857+00:00"
+    },
+    "bandcamp:costheta": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://costheta.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:23:28.621660+00:00"
+    },
+    "bandcamp:kaalnagini": {
+      "name": "Refracted Lights Of A Blind God",
+      "platform": "bandcamp",
+      "url": "https://kaalnagini.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:23:30.650774+00:00"
+    },
+    "bandcamp:kamakhyarecords": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://kamakhyarecords.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:25:19.906012+00:00"
+    },
+    "bandcamp:ariii": {
+      "name": "Genesis",
+      "platform": "bandcamp",
+      "url": "https://ariii.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:25:21.928617+00:00"
+    },
+    "bandcamp:kasck": {
+      "name": "Deal with the Devil (EP)",
+      "platform": "bandcamp",
+      "url": "https://kasck.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:25:27.817887+00:00"
+    },
+    "bandcamp:klypp": {
+      "name": "Manifest",
+      "platform": "bandcamp",
+      "url": "https://klypp.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:25:29.805463+00:00"
+    },
+    "bandcamp:cyclopeaneyeproductions": {
+      "name": "Scorn Coalescence (Split)",
+      "platform": "bandcamp",
+      "url": "https://cyclopeaneyeproductions.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:25:31.681644+00:00"
+    },
+    "bandcamp:skyriderrocks": {
+      "name": "Traveller Of Starlit Skies",
+      "platform": "bandcamp",
+      "url": "https://skyriderrocks.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:25:33.962786+00:00"
+    },
+    "spotify:2eOZNXw0A4cQKmsVPpIcMY": {
+      "name": "Ustad Sultan Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2eOZNXw0A4cQKmsVPpIcMY",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T05:30:45.995552+00:00"
+    },
+    "spotify:7dIpKWlEeAljA20vFJ82RD": {
+      "name": "Roar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7dIpKWlEeAljA20vFJ82RD",
+      "emails": [
+        "roar.owen@gmail.com",
+        "simon@disk-agency.de",
+        "yiwei@mbtouring.us"
+      ],
+      "scraped_at": "2026-11-18T05:31:01.823993+00:00"
+    },
+    "spotify:1CGbcdGB3aFFUCjaJimwER": {
+      "name": "Rahgir",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1CGbcdGB3aFFUCjaJimwER",
+      "emails": [
+        "rahgirlive@gmail.com",
+        "rahgirofficial@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T05:31:29.783074+00:00"
+    },
+    "spotify:5A5bbXuMkVh28lxVO4y25g": {
+      "name": "M.H.R",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5A5bbXuMkVh28lxVO4y25g",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:34:42.177230+00:00"
+    },
+    "spotify:5HrGNVmY12srDtUFxDd49Z": {
+      "name": "The Siege",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5HrGNVmY12srDtUFxDd49Z",
+      "emails": [
+        "anshul@fromthejump.in"
+      ],
+      "scraped_at": "2026-11-18T05:35:09.181906+00:00"
+    },
+    "spotify:69TcMkhvenAeokIhBGIUCQ": {
+      "name": "Bob",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/69TcMkhvenAeokIhBGIUCQ",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:35:26.515495+00:00"
+    },
+    "spotify:5tNPWDHHd7MY52S9ZVxUmN": {
+      "name": "Risk Music",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5tNPWDHHd7MY52S9ZVxUmN",
+      "emails": [
+        "hundredmillionmusic@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T05:47:31.644573+00:00"
+    },
+    "spotify:0T1CMVkqffHlqEk4BcAph1": {
+      "name": "Tulsi Kumar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0T1CMVkqffHlqEk4BcAph1",
+      "emails": [
+        "info@tulsikumaar.com"
+      ],
+      "scraped_at": "2026-11-18T05:47:35.715421+00:00"
+    },
+    "spotify:4KEHIUSoWCcqrk8AddTE1O": {
+      "name": "Panchiko",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O",
+      "emails": [
+        "panchikomanagement@gmail.com",
+        "panchikodeathmetal@gmail.com",
+        "jordan@akissofdeath.com"
+      ],
+      "scraped_at": "2026-11-18T05:47:59.582959+00:00"
+    },
+    "spotify:04cetTUz2JTzXBqFKO5YB5": {
+      "name": "The Wrens",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/04cetTUz2JTzXBqFKO5YB5",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:48:19.540664+00:00"
+    },
+    "spotify:4XX9YjNQrHTZfZz3DCX6DP": {
+      "name": "girli",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4XX9YjNQrHTZfZz3DCX6DP",
+      "emails": [
+        "info@girlimusic.com",
+        "hi@terrible.group",
+        "development@thetrevorproject.org",
+        "contest-uk@believe.com",
+        "giving@thetrevorproject.org"
+      ],
+      "scraped_at": "2026-11-18T05:48:51.717879+00:00"
+    },
+    "spotify:3hihvmS048d6bb8YlZaTU1": {
+      "name": "Lucia & The Best Boys",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3hihvmS048d6bb8YlZaTU1",
+      "emails": [
+        "luciamusicx@gmail.com",
+        "hamish@bounsemgmt.com",
+        "sally.dunstone@primarytalent.com"
+      ],
+      "scraped_at": "2026-11-18T05:49:20.126346+00:00"
+    },
+    "spotify:5LHRHt1k9lMyONurDHEdrp": {
+      "name": "Tyga",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:49:26.265846+00:00"
+    },
+    "spotify:5NGO30tJxFlKixkPSgXcFE": {
+      "name": "The Police",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5NGO30tJxFlKixkPSgXcFE",
+      "emails": [
+        "info@umusic.com"
+      ],
+      "scraped_at": "2026-11-18T05:49:40.890683+00:00"
+    },
+    "spotify:7FIoB5PHdrMZVC3q2HE5MS": {
+      "name": "George Harrison",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7FIoB5PHdrMZVC3q2HE5MS",
+      "emails": [
+        "info@dhsystems.com"
+      ],
+      "scraped_at": "2026-11-18T05:50:11.223612+00:00"
+    },
+    "spotify:2DpITTpb4v5SQtB3iA4A44": {
+      "name": "Rishi Rich",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2DpITTpb4v5SQtB3iA4A44",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T05:55:01.576014+00:00"
+    },
+    "bandcamp:shahevsen": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://shahevsen.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:44.264734+00:00"
+    },
+    "bandcamp:amennwihaan": {
+      "name": "Tabeer",
+      "platform": "bandcamp",
+      "url": "https://amennwihaan.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:46.227820+00:00"
+    },
+    "bandcamp:pratyushdhiman": {
+      "name": "Aziyat",
+      "platform": "bandcamp",
+      "url": "https://pratyushdhiman.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:51.887575+00:00"
+    },
+    "bandcamp:shvan": {
+      "name": "sky",
+      "platform": "bandcamp",
+      "url": "https://shvan.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:53.591087+00:00"
+    },
+    "bandcamp:maatibaani": {
+      "name": "Maatibaani, Vol. 1",
+      "platform": "bandcamp",
+      "url": "https://maatibaani.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:55.274009+00:00"
+    },
+    "bandcamp:lilindia1980": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://lilindia1980.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:57.406661+00:00"
+    },
+    "bandcamp:blackflip": {
+      "name": "Obsession (Original Mix)",
+      "platform": "bandcamp",
+      "url": "https://blackflip.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:55:59.095743+00:00"
+    },
+    "bandcamp:shashirajproductions": {
+      "name": "Music",
+      "platform": "bandcamp",
+      "url": "https://shashirajproductions.bandcamp.com",
+      "emails": [],
+      "scraped_at": "2026-11-18T05:56:01.233352+00:00"
+    },
+    "spotify:5wJ1H6ud777odtZl5gG507": {
+      "name": "Vishal Mishra",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:31:35.955010+00:00"
+    },
+    "spotify:5gVozagAcRKYCeAVnlC3Nk": {
+      "name": "Vilen",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5gVozagAcRKYCeAVnlC3Nk",
+      "emails": [
+        "what@darksmusic.in",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:31:58.581734+00:00"
+    },
+    "spotify:41Nu7NgAj9rJxjj7JDuXrV": {
+      "name": "Peter Cat Recording Co.",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/41Nu7NgAj9rJxjj7JDuXrV",
+      "emails": [
+        "dhruv@pagalhaina.com"
+      ],
+      "scraped_at": "2026-11-18T06:32:24.835700+00:00"
+    },
+    "spotify:6xlrAAgxcRlgCXnbg2hcFc": {
+      "name": "The Yellow Diary",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6xlrAAgxcRlgCXnbg2hcFc",
+      "emails": [
+        "arjun.shah@sharkandink.com",
+        "tydontour@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:32:57.683587+00:00"
+    },
+    "spotify:4h9hF2bDVS8HY1weu9IYg5": {
+      "name": "Aditya Jagdhane",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4h9hF2bDVS8HY1weu9IYg5",
+      "emails": [
+        "info@soundbetter.com",
+        "ignite@adityajagdhane.in"
+      ],
+      "scraped_at": "2026-11-18T06:33:13.226429+00:00"
+    },
+    "spotify:1CVdS2gpCSuAtCRX4ON0eI": {
+      "name": "Bevin Ashly",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1CVdS2gpCSuAtCRX4ON0eI",
+      "emails": [
+        "support@signalraven.com"
+      ],
+      "scraped_at": "2026-11-18T06:33:36.876471+00:00"
+    },
+    "spotify:2JyXbdaqTrW5gtEVQWVq2v": {
+      "name": "Hardik Tongia",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2JyXbdaqTrW5gtEVQWVq2v",
+      "emails": [
+        "paragjaintongia@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:34:02.067719+00:00"
+    },
+    "spotify:090PpYtpdS3qGA1VlxblF1": {
+      "name": "Musidk",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/090PpYtpdS3qGA1VlxblF1",
+      "emails": [
+        "realmusidk@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:34:21.628542+00:00"
+    },
+    "spotify:0qpBGpYogdqtCqzQaRtyaw": {
+      "name": "SUNSHINE BENZI",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0qpBGpYogdqtCqzQaRtyaw",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:34:45.014842+00:00"
+    },
+    "spotify:58F7GiE7DxSKkQga6ccV6R": {
+      "name": "Ishu Music",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/58F7GiE7DxSKkQga6ccV6R",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:34:52.587500+00:00"
+    },
+    "spotify:1W5u8Bz2yimyuuI8QNYsNO": {
+      "name": "Shahin Najafi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1W5u8Bz2yimyuuI8QNYsNO",
+      "emails": [
+        "managershahinnajafi@gmail.com",
+        "sia@emhproductions.com"
+      ],
+      "scraped_at": "2026-11-18T06:36:28.638716+00:00"
+    },
+    "spotify:5069JTmv5ZDyPeZaCCXiCg": {
+      "name": "wave to earth",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5069JTmv5ZDyPeZaCCXiCg",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:36:47.927267+00:00"
+    },
+    "spotify:2FKWNmZWDBZR4dE5KX4plR": {
+      "name": "Diljit Dosanjh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR",
+      "emails": [
+        "officialdosanjh@gmail.com",
+        "fmsdosanjh@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:45:03.317484+00:00"
+    },
+    "spotify:7967TUOaS203OMlBrsHS8X": {
+      "name": "Hans Raj Hans",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7967TUOaS203OMlBrsHS8X",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:45:13.650297+00:00"
+    },
+    "spotify:5kvGYraWFlXs2Jbt1Kphn8": {
+      "name": "Gippy Grewal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5kvGYraWFlXs2Jbt1Kphn8",
+      "emails": [
+        "cbitss.prime@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:45:20.942508+00:00"
+    },
+    "spotify:3ttzOzBpRWRBzhn6thqhdT": {
+      "name": "Gurdas Maan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3ttzOzBpRWRBzhn6thqhdT",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:45:44.625476+00:00"
+    },
+    "spotify:1x02ug1CLkx7mrQP9FRswh": {
+      "name": "Amrinder Gill",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1x02ug1CLkx7mrQP9FRswh",
+      "emails": [
+        "support@onede.co"
+      ],
+      "scraped_at": "2026-11-18T06:45:51.355497+00:00"
+    },
+    "spotify:0DyXyd0D6fMUsuD6yONANx": {
+      "name": "Miss Pooja",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0DyXyd0D6fMUsuD6yONANx",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:46:01.232936+00:00"
+    },
+    "spotify:2wmT2Bx63mrFKMYGQieYi3": {
+      "name": "Jasbir Jassi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2wmT2Bx63mrFKMYGQieYi3",
+      "emails": [
+        "bookings@jasbirjassi.com",
+        "info@jasbirjassi.com",
+        "teamjasbirjassi@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:46:10.853629+00:00"
+    },
+    "spotify:2tcB32mxjVzmLcyfGizWNX": {
+      "name": "Surjit Bindrakhia",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2tcB32mxjVzmLcyfGizWNX",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:46:25.422439+00:00"
+    },
+    "spotify:3JKOjnTItO7xSkbNNEgHdQ": {
+      "name": "Didar Sandhu",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3JKOjnTItO7xSkbNNEgHdQ",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:46:35.508719+00:00"
+    },
+    "spotify:7w4cOzDZ5rfomlKHfunmbV": {
+      "name": "Lehmber Hussainpuri",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7w4cOzDZ5rfomlKHfunmbV",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:46:46.221624+00:00"
+    },
+    "spotify:0HxtcCAChJ1LBl0Kxr8DVN": {
+      "name": "Amar Noori",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0HxtcCAChJ1LBl0Kxr8DVN",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:46:55.609734+00:00"
+    },
+    "spotify:1RZATJXuzNpM3hS4wglC6i": {
+      "name": "Sardool Sikander",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1RZATJXuzNpM3hS4wglC6i",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:47:05.836281+00:00"
+    },
+    "spotify:5DHi2MeoRgAwPE0A0qwRMl": {
+      "name": "Gurinder Gill",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5DHi2MeoRgAwPE0A0qwRMl",
+      "emails": [
+        "info@worldisours.shop",
+        "wax@t1-.ayr"
+      ],
+      "scraped_at": "2026-11-18T06:47:26.912441+00:00"
+    },
+    "spotify:2ENaPFnsKa9MlutVokd6es": {
+      "name": "Babbu Maan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2ENaPFnsKa9MlutVokd6es",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:47:35.117366+00:00"
+    },
+    "spotify:350iWjmCBHM1a2xlChpHPR": {
+      "name": "Karandeep",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/350iWjmCBHM1a2xlChpHPR",
+      "emails": [
+        "karandeep.co.in@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:47:55.182198+00:00"
+    },
+    "spotify:6NhiWVGtq25QmacOUbTXKf": {
+      "name": "Harbhajan Mann",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6NhiWVGtq25QmacOUbTXKf",
+      "emails": [
+        "hm4live@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:48:23.536927+00:00"
+    },
+    "spotify:5nB8qMUrfdM3RTVIhLTmQK": {
+      "name": "Noor Chahal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5nB8qMUrfdM3RTVIhLTmQK",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:48:39.618937+00:00"
+    },
+    "spotify:6ZBd1hRd7fSEEn7UM1UDCv": {
+      "name": "Raj Brar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6ZBd1hRd7fSEEn7UM1UDCv",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:48:49.073208+00:00"
+    },
+    "spotify:5vcVRe4VaPTD8dpvGqMuNb": {
+      "name": "Mahideep",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5vcVRe4VaPTD8dpvGqMuNb",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:49:09.460219+00:00"
+    },
+    "spotify:25N0Y7s16YDki4yBqx5fYV": {
+      "name": "Rohit Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/25N0Y7s16YDki4yBqx5fYV",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:49:15.024174+00:00"
+    },
+    "spotify:60DE9wMRa8UY5HuaOx5Zn5": {
+      "name": "Meeh Malik",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/60DE9wMRa8UY5HuaOx5Zn5",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:49:21.264926+00:00"
+    },
+    "spotify:1pVa06V6kYC3icce99lXQI": {
+      "name": "Lovenish Sharma",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1pVa06V6kYC3icce99lXQI",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:49:49.427396+00:00"
+    },
+    "spotify:0uXihvBl8XFFRexglFWEms": {
+      "name": "Bakshi Oye",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0uXihvBl8XFFRexglFWEms",
+      "emails": [
+        "parassingh619@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:49:55.499464+00:00"
+    },
+    "spotify:0Kauc1rfdIpAAQbz3omulU": {
+      "name": "Jasdeep Sappal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0Kauc1rfdIpAAQbz3omulU",
+      "emails": [
+        "sappaljasdeep@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:50:21.757113+00:00"
+    },
+    "spotify:085hsDPHYiY3PQzE25KjcX": {
+      "name": "Prince Sethi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/085hsDPHYiY3PQzE25KjcX",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:50:41.722418+00:00"
+    },
+    "spotify:7bGcTdqpFyXBpqxJEbW5Rs": {
+      "name": "Remo singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7bGcTdqpFyXBpqxJEbW5Rs",
+      "emails": [
+        "contact@remosingh.in",
+        "hemantremo@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:51:10.797572+00:00"
+    },
+    "spotify:79mjISM2eHu96BNO8xZx6X": {
+      "name": "himRAAG",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/79mjISM2eHu96BNO8xZx6X",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:51:19.961216+00:00"
+    },
+    "spotify:1djy6PlYDDEb2I1RLA3gtd": {
+      "name": "Sugreev Roman",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1djy6PlYDDEb2I1RLA3gtd",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:51:38.579169+00:00"
+    },
+    "spotify:5W2WRTSlU4B7m8BoMvpkGF": {
+      "name": "Project Indian Dust",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5W2WRTSlU4B7m8BoMvpkGF",
+      "emails": [
+        "projectindiandust@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:52:03.173091+00:00"
+    },
+    "spotify:5tLhHiETNjUhoVkhTUKiyd": {
+      "name": "Prayagraj Tiwari",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5tLhHiETNjUhoVkhTUKiyd",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:52:18.573247+00:00"
+    },
+    "spotify:3mpgtUc7wYBNjr04gEiQ4u": {
+      "name": "Zubeen Garg",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3mpgtUc7wYBNjr04gEiQ4u",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:52:25.240151+00:00"
+    },
+    "spotify:3gBKY0y3dFFVRqicLnVZYz": {
+      "name": "Alka Yagnik",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3gBKY0y3dFFVRqicLnVZYz",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:52:31.654679+00:00"
+    },
+    "spotify:4YRxDV8wJFPHPTeXepOstw": {
+      "name": "Arijit Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw",
+      "emails": [
+        "singharijit523@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:52:38.054362+00:00"
+    },
+    "spotify:5cB4d4jPYjMT326sjihQ4m": {
+      "name": "Shaan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:53:04.722977+00:00"
+    },
+    "spotify:2jqTyPt0UZGrthPF4KMpeN": {
+      "name": "Bappi Lahiri",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2jqTyPt0UZGrthPF4KMpeN",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:53:16.160153+00:00"
+    },
+    "spotify:3SBWeRybza4sJUr6Kjmft2": {
+      "name": "Shah Rukh Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3SBWeRybza4sJUr6Kjmft2",
+      "emails": [
+        "srkfans@redchillies.com"
+      ],
+      "scraped_at": "2026-11-18T06:53:38.799702+00:00"
+    },
+    "spotify:4mBxoO0pAcMbAwuTcrcLMc": {
+      "name": "Alisha Chinai",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4mBxoO0pAcMbAwuTcrcLMc",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:54:01.422329+00:00"
+    },
+    "spotify:4oVMLzAqW6qhRpZWt8fNw4": {
+      "name": "Kailash Kher",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4oVMLzAqW6qhRpZWt8fNw4",
+      "emails": [
+        "talktous@kailasa.co",
+        "info@kailashkher.com",
+        "creaadesignstaff@gmail.com",
+        "satish.iyer@kailasa.co"
+      ],
+      "scraped_at": "2026-11-18T06:54:28.329678+00:00"
+    },
+    "spotify:5GnnSrwNCGyfAU4zuIytiS": {
+      "name": "Mohit Chauhan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:54:48.332900+00:00"
+    },
+    "spotify:7HCqGPJcQTyGJ2yqntbuyr": {
+      "name": "Amit Trivedi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7HCqGPJcQTyGJ2yqntbuyr",
+      "emails": [
+        "amit@atstudios.in"
+      ],
+      "scraped_at": "2026-11-18T06:55:23.994394+00:00"
+    },
+    "spotify:5T2I75UlGBcWd5nVyfmL13": {
+      "name": "Mika Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5T2I75UlGBcWd5nVyfmL13",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:55:33.123426+00:00"
+    },
+    "spotify:0L5GV6LN8SWWUWIdBbTLTZ": {
+      "name": "Shankar-Ehsaan-Loy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0L5GV6LN8SWWUWIdBbTLTZ",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:55:40.649503+00:00"
+    },
+    "spotify:6nAVJkZZ55jorZmO5bpezv": {
+      "name": "Falguni Pathak",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6nAVJkZZ55jorZmO5bpezv",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:55:52.679696+00:00"
+    },
+    "spotify:4IKVDbCSBTxBeAsMKjAuTs": {
+      "name": "Armaan Malik",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4IKVDbCSBTxBeAsMKjAuTs",
+      "emails": [
+        "bookings@armaanmalik.com",
+        "team@armaanmalik.com"
+      ],
+      "scraped_at": "2026-11-18T06:56:20.874780+00:00"
+    },
+    "spotify:0Xbdgzdm7k9BJ5gUgmAkpy": {
+      "name": "Indian Ocean",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0Xbdgzdm7k9BJ5gUgmAkpy",
+      "emails": [
+        "indianoceanmusic@gmail.com",
+        "indianoceanfisherman@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:56:51.909661+00:00"
+    },
+    "spotify:1tqysapcCh1lWEAc9dIFpa": {
+      "name": "Jubin Nautiyal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1tqysapcCh1lWEAc9dIFpa",
+      "emails": [],
+      "scraped_at": "2026-11-18T06:56:59.012802+00:00"
+    },
+    "spotify:5puYkZFJ4JkrJGEYnMSNVd": {
+      "name": "Euphoria",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5puYkZFJ4JkrJGEYnMSNVd",
+      "emails": [
+        "bulkbooking@district.in"
+      ],
+      "scraped_at": "2026-11-18T06:57:18.294685+00:00"
+    },
+    "spotify:0cGUyn1Hk4stZda7WqMAbS": {
+      "name": "Madhuri Dixit",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0cGUyn1Hk4stZda7WqMAbS",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:57:50.161662+00:00"
+    },
+    "spotify:2FPwX3Gh0w4Qr1v3zSTtcT": {
+      "name": "Papon",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2FPwX3Gh0w4Qr1v3zSTtcT",
+      "emails": [
+        "info@papon.in"
+      ],
+      "scraped_at": "2026-11-18T06:57:58.275976+00:00"
+    },
+    "spotify:7hYZXC29LqX4vWGloviTyG": {
+      "name": "Baba Sehgal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7hYZXC29LqX4vWGloviTyG",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T06:58:08.335657+00:00"
+    },
+    "spotify:5Z8nzSJRSo4HRcUOzemnC1": {
+      "name": "Juss",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5Z8nzSJRSo4HRcUOzemnC1",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:00:03.678728+00:00"
+    },
+    "spotify:5azWSYXVoLKYKHlR5zNJ7i": {
+      "name": "Sharry Mann",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5azWSYXVoLKYKHlR5zNJ7i",
+      "emails": [
+        "bulkbooking@district.in",
+        "shaypeproduction@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:00:33.902123+00:00"
+    },
+    "spotify:3iGhlvzpXc0UHBQ7klAItX": {
+      "name": "Mitraz",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3iGhlvzpXc0UHBQ7klAItX",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:00:49.499340+00:00"
+    },
+    "spotify:0bRPtPZQkWHeG7MGk9eWlh": {
+      "name": "Romy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh",
+      "emails": [
+        "mainhoonromy@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:01:16.171267+00:00"
+    },
+    "spotify:568wiI9QuqnIxbG9BWhgpG": {
+      "name": "Gaurav Raina",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/568wiI9QuqnIxbG9BWhgpG",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:02:11.530152+00:00"
+    },
+    "spotify:3yOHCFUZRsaHUu1yefR8ck": {
+      "name": "Khasa Aala Chahar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3yOHCFUZRsaHUu1yefR8ck",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:02:17.048298+00:00"
+    },
+    "spotify:5RnjdaS0Pqb4KgWvCoohs8": {
+      "name": "Raju Punjabi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5RnjdaS0Pqb4KgWvCoohs8",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:02:29.433928+00:00"
+    },
+    "spotify:1VBflYyxBhnDc9uVib98rw": {
+      "name": "Icona Pop",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1VBflYyxBhnDc9uVib98rw",
+      "emails": [
+        "adis@happyhomemusic.com"
+      ],
+      "scraped_at": "2026-11-18T07:02:59.894112+00:00"
+    },
+    "spotify:1pRaG81GsVtaTBuVSpldt2": {
+      "name": "Pop Evil",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1pRaG81GsVtaTBuVSpldt2",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:03:28.176826+00:00"
+    },
+    "spotify:2cCUtGK9sDU2EoElnk0GNB": {
+      "name": "The National",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2cCUtGK9sDU2EoElnk0GNB",
+      "emails": [
+        "info@americanmary.com",
+        "danae@grandstandhq.com",
+        "erik@americanmary.com",
+        "jamesa@freetradeagency.co.uk",
+        "kfrench@caa.com",
+        "shop@americanmary.com",
+        "bbutcher@ohiodems.org",
+        "membership@bn.com"
+      ],
+      "scraped_at": "2026-11-18T07:03:58.599667+00:00"
+    },
+    "spotify:4OoMVE1kftz7ZTenSVdrLq": {
+      "name": "LoFi Tokyo",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4OoMVE1kftz7ZTenSVdrLq",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:04:04.508734+00:00"
+    },
+    "spotify:1MWKy0Hucv9MInRiOf0Duh": {
+      "name": "Semicolon",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1MWKy0Hucv9MInRiOf0Duh",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:04:10.650570+00:00"
+    },
+    "spotify:4MJZBb8KABfKw0gzfgacpO": {
+      "name": "Raga",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4MJZBb8KABfKw0gzfgacpO",
+      "emails": [
+        "ragaenquiryforbusiness@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:04:34.152936+00:00"
+    },
+    "spotify:0TwG8C39WJIfFlcPrhxHST": {
+      "name": "Yashraj",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0TwG8C39WJIfFlcPrhxHST",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:04:50.715053+00:00"
+    },
+    "spotify:3eDT9fwXKuHWFvgZaaYC5v": {
+      "name": "Sunidhi Chauhan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:05:18.856397+00:00"
+    },
+    "spotify:2R4yA8DlTWiUCpYlC0NMZh": {
+      "name": "Sarkar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2R4yA8DlTWiUCpYlC0NMZh",
+      "emails": [
+        "queries-workwsarkar@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:05:33.648387+00:00"
+    },
+    "spotify:0z4Mzficie9vUzDmz4Hy9G": {
+      "name": "BIG KAY SMG",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0z4Mzficie9vUzDmz4Hy9G",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:05:39.787367+00:00"
+    },
+    "spotify:4eu7AyzvnafwOygTQlfAMu": {
+      "name": "Baggh-e SMG",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4eu7AyzvnafwOygTQlfAMu",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:05:54.101358+00:00"
+    },
+    "spotify:34gAaWeYZoRER7MY3KBy1Q": {
+      "name": "Riar Saab",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/34gAaWeYZoRER7MY3KBy1Q",
+      "emails": [
+        "artists@gully-gang.com"
+      ],
+      "scraped_at": "2026-11-18T07:06:10.922497+00:00"
+    },
+    "spotify:6woKompAdi85uFZpAcqPhP": {
+      "name": "ApolloRed1",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6woKompAdi85uFZpAcqPhP",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:06:16.278027+00:00"
+    },
+    "spotify:4B9efXsA6sv4w3vts8E0T7": {
+      "name": "Sanju Rathod",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4B9efXsA6sv4w3vts8E0T7",
+      "emails": [
+        "brand-india@believe.com",
+        "sync-india@believedigital.com",
+        "sync.5262studios@gmail.com",
+        "support@swiggy.in"
+      ],
+      "scraped_at": "2026-11-18T07:06:34.161767+00:00"
+    },
+    "spotify:0mJDQBWytBhOh5JB1DOQ1c": {
+      "name": "Jasmine Sandlas",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:06:40.260513+00:00"
+    },
+    "spotify:1IMZlbjHW9DCrW6xbtjI6F": {
+      "name": "Pragathi Guruprasad",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1IMZlbjHW9DCrW6xbtjI6F",
+      "emails": [
+        "singerpragathi@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:07:10.301623+00:00"
+    },
+    "spotify:4bOqW6xGi7n9315ErmJ2Um": {
+      "name": "Sunny M.R.",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4bOqW6xGi7n9315ErmJ2Um",
+      "emails": [
+        "info@tmtalentmanagement.com",
+        "support@push.fm"
+      ],
+      "scraped_at": "2026-11-18T07:07:42.152764+00:00"
+    },
+    "spotify:39v5154nNeWJGatKDkLGu9": {
+      "name": "Greer",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/39v5154nNeWJGatKDkLGu9",
+      "emails": [
+        "raven@drstevengreer.com",
+        "help@embedpress.com"
+      ],
+      "scraped_at": "2026-11-18T07:08:22.340114+00:00"
+    },
+    "spotify:1VQ8riQ31zVHtlxiCC9EZE": {
+      "name": "Will Wood",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1VQ8riQ31zVHtlxiCC9EZE",
+      "emails": [
+        "ealugame@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:08:29.015964+00:00"
+    },
+    "spotify:6IdtcAwaNVAggwd6sCKgTI": {
+      "name": "Zoé",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6IdtcAwaNVAggwd6sCKgTI",
+      "emails": [
+        "jmontemayor@seitrack.mx"
+      ],
+      "scraped_at": "2026-11-18T07:09:05.754035+00:00"
+    },
+    "spotify:7yqoq4MWdw2ZNyAKDqH0fE": {
+      "name": "Yuvraj Tung",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7yqoq4MWdw2ZNyAKDqH0fE",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:09:25.758906+00:00"
+    },
+    "spotify:0IMB9ZqS18okmvGMGYzl45": {
+      "name": "Arsh Heer",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0IMB9ZqS18okmvGMGYzl45",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:09:44.600271+00:00"
+    },
+    "spotify:6mzlZZrpYoA0g1m1jbNwMs": {
+      "name": "Nav Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6mzlZZrpYoA0g1m1jbNwMs",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:10:09.205473+00:00"
+    },
+    "spotify:7yK3vix9XmeNwPDmjGs78F": {
+      "name": "Manal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F",
+      "emails": [
+        "manalbench18@gmail.com",
+        "manalbenchlikha@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:11:42.580188+00:00"
+    },
+    "spotify:51kyrUsAVqUBcoDEMFkX12": {
+      "name": "Hindia",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/51kyrUsAVqUBcoDEMFkX12",
+      "emails": [
+        "booking@hindia1024.com",
+        "contest-us@believedigital.com",
+        "dpo@believedigital.com",
+        "cs.sdy@suneatercoven.com"
+      ],
+      "scraped_at": "2026-11-18T07:12:05.293986+00:00"
+    },
+    "spotify:2CLWZP9ZwueC8Yx9ORbxlW": {
+      "name": "bis",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2CLWZP9ZwueC8Yx9ORbxlW",
+      "emails": [
+        "thebishq@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:12:30.702735+00:00"
+    },
+    "spotify:07QEuhtrNmmZ0zEcqE9SF6": {
+      "name": "Owl City",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/07QEuhtrNmmZ0zEcqE9SF6",
+      "emails": [
+        "corinnemccrory@poweredbyarmada.com",
+        "owlcity@riseupartists.com"
+      ],
+      "scraped_at": "2026-11-18T07:13:05.950958+00:00"
+    },
+    "spotify:33EUXrFKGjpUSGacqEHhU4": {
+      "name": "Iggy Pop",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4",
+      "emails": [
+        "social@iggypop.com"
+      ],
+      "scraped_at": "2026-11-18T07:13:29.709259+00:00"
+    },
+    "spotify:3l0CmX0FuQjFxr8SK7Vqag": {
+      "name": "Clairo",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3l0CmX0FuQjFxr8SK7Vqag",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:13:45.820834+00:00"
+    },
+    "spotify:08hHTBHlv0WRXWlyrsb6Kv": {
+      "name": "MEOVV",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/08hHTBHlv0WRXWlyrsb6Kv",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:14:12.286761+00:00"
+    },
+    "spotify:59cXfBldx8F2Fpq86R4MVV": {
+      "name": "maahi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/59cXfBldx8F2Fpq86R4MVV",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:15:04.519617+00:00"
+    },
+    "spotify:5RyMh1IvhH3f3mKNItWdMc": {
+      "name": "DJ Suzy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5RyMh1IvhH3f3mKNItWdMc",
+      "emails": [
+        "info@djsuzy.online",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:15:35.996375+00:00"
+    },
+    "spotify:12CpR4SNDzVIlDoPSeNFeW": {
+      "name": "Shashaa Tirupati",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/12CpR4SNDzVIlDoPSeNFeW",
+      "emails": [
+        "sashasublime@gmail.com",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:16:09.687738+00:00"
+    },
+    "spotify:1IhYKuB1umkhDrqMxlw4Pc": {
+      "name": "Fakira",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1IhYKuB1umkhDrqMxlw4Pc",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:16:12.095170+00:00"
+    },
+    "spotify:3XjXhRHZjamOXeraqTWff7": {
+      "name": "Asad Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3XjXhRHZjamOXeraqTWff7",
+      "emails": [
+        "music@asadkhan.life"
+      ],
+      "scraped_at": "2026-11-18T07:16:38.119719+00:00"
+    },
+    "spotify:2ijWbN5KykTYiBoVmhzCTU": {
+      "name": "Jagjit Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2ijWbN5KykTYiBoVmhzCTU",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:16:46.683984+00:00"
+    },
+    "spotify:0LruguA5aIP6yvLUIkxANh": {
+      "name": "Noor Jehan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0LruguA5aIP6yvLUIkxANh",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:16:56.219801+00:00"
+    },
+    "spotify:69GGBxA162lTqCwzJG5jLp": {
+      "name": "The Chainsmokers",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:17:28.089839+00:00"
+    },
+    "spotify:3Me35AWHCGqW4sZ7bWWJt1": {
+      "name": "Xavi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1",
+      "emails": [
+        "xavii@intheblackmedia.com"
+      ],
+      "scraped_at": "2026-11-18T07:18:31.448325+00:00"
+    },
+    "spotify:6LuN9FCkKOj5PcnpouEgny": {
+      "name": "Khalid",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny",
+      "emails": [
+        "info@righthandco.com"
+      ],
+      "scraped_at": "2026-11-18T07:19:01.994771+00:00"
+    },
+    "spotify:687cZJR45JO7jhk1LHIbgq": {
+      "name": "Tems",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq",
+      "emails": [
+        "info@temsbaby.com",
+        "initiative@leadingvibe.com",
+        "initiative@leadingvibe.org",
+        "summer.marshall@caa.com"
+      ],
+      "scraped_at": "2026-11-18T07:19:28.285577+00:00"
+    },
+    "spotify:1Gh0pCAxpjw0Iq3JMoVAwO": {
+      "name": "Ty Myers",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1Gh0pCAxpjw0Iq3JMoVAwO",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:19:33.077952+00:00"
+    },
+    "spotify:6ydoSd3N2mwgwBHtF6K7eX": {
+      "name": "Calum Scott",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6ydoSd3N2mwgwBHtF6K7eX",
+      "emails": [
+        "jon.ollier@onefiinix.com"
+      ],
+      "scraped_at": "2026-11-18T07:20:02.430493+00:00"
+    },
+    "spotify:19k8AgwwTSxeaxkOuCQEJs": {
+      "name": "Jelly Roll",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/19k8AgwwTSxeaxkOuCQEJs",
+      "emails": [
+        "hunter.williams@caa.com"
+      ],
+      "scraped_at": "2026-11-18T07:20:27.035518+00:00"
+    },
+    "spotify:5MmVJVhhYKQ86izuGHzJYA": {
+      "name": "MIKA",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5MmVJVhhYKQ86izuGHzJYA",
+      "emails": [
+        "mgmt@yomika.com",
+        "press@yomika.com",
+        "info@umusic.com",
+        "live@yomika.com"
+      ],
+      "scraped_at": "2026-11-18T07:20:39.007839+00:00"
+    },
+    "spotify:1JdHoZwkwOmX2Pl2iTwnzc": {
+      "name": "Vishal Bhardwaj",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1JdHoZwkwOmX2Pl2iTwnzc",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:20:43.638545+00:00"
+    },
+    "spotify:1e3Yx1PLC5EP8lz0OFOHda": {
+      "name": "Meghdeep Bose",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1e3Yx1PLC5EP8lz0OFOHda",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:21:44.797761+00:00"
+    },
+    "spotify:0aLbfu2yo1hLo6J0SNBSPp": {
+      "name": "Badal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0aLbfu2yo1hLo6J0SNBSPp",
+      "emails": [
+        "info@tmtalentmanagement.com",
+        "business.bnftv@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:22:03.888593+00:00"
+    },
+    "spotify:6FziTGxRwHQviQ4uZdSdIP": {
+      "name": "Maalavika Sundar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6FziTGxRwHQviQ4uZdSdIP",
+      "emails": [
+        "me@maalavikasundar.in"
+      ],
+      "scraped_at": "2026-11-18T07:22:23.605201+00:00"
+    },
+    "spotify:6SWmwFBXIsxhIx5XPkYo0a": {
+      "name": "Josh Brar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6SWmwFBXIsxhIx5XPkYo0a",
+      "emails": [
+        "joshbrar@bbp.live"
+      ],
+      "scraped_at": "2026-11-18T07:22:27.706920+00:00"
+    },
+    "spotify:6RWbIF7ghLlX3R3J32QRTp": {
+      "name": "Iqbal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6RWbIF7ghLlX3R3J32QRTp",
+      "emails": [],
+      "scraped_at": "2026-11-18T07:22:32.718616+00:00"
+    },
+    "spotify:2RJawMqX9ESxws2KMtHyP3": {
+      "name": "Deep Jandu",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3",
+      "emails": [
+        "deepjandumusic@gmail.com",
+        "contact@deepjandu.com",
+        "info@deepjandu.com",
+        "tanveer@deepjandu.com"
+      ],
+      "scraped_at": "2026-11-18T07:23:00.652143+00:00"
+    },
+    "spotify:6PdJJhJWHFRtoERTQ8JGq1": {
+      "name": "Navaan Sandhu",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1",
+      "emails": [
+        "navaansandhu@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T07:23:24.166847+00:00"
+    },
+    "spotify:24BYRlsS8uIO4jA71mJ4Js": {
+      "name": "Imran Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/24BYRlsS8uIO4jA71mJ4Js",
+      "emails": [
+        "info@imrankhanworld.com",
+        "contest-in@believedigital.com"
+      ],
+      "scraped_at": "2026-11-18T07:23:52.725383+00:00"
+    },
+    "spotify:0SWOtgI95g7oVrP9halrmP": {
+      "name": "Bohemia",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0SWOtgI95g7oVrP9halrmP",
+      "emails": [
+        "appeals@kick.com",
+        "business@kick.com",
+        "careers@kick.com",
+        "kickpartners@kick.com",
+        "sara@kick.com",
+        "subscriptions@kick.com",
+        "support@kick.com",
+        "techsupport@kick.com",
+        "username@gmail.com",
+        "verify@kick.com"
+      ],
+      "scraped_at": "2026-11-18T07:24:15.225536+00:00"
+    },
+    "twitter:LesleLewis": {
+      "name": "Leslee Lewis",
+      "platform": "twitter",
+      "url": "https://x.com/LesleLewis",
+      "emails": [
+        "leslelewisoffice@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T08:18:41.077446+00:00"
+    },
+    "twitter:FarOutAkhtar": {
+      "name": "Farhan Akhtar",
+      "platform": "twitter",
+      "url": "https://x.com/FarOutAkhtar",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:18:45.563542+00:00"
+    },
+    "twitter:subodhhsharma": {
+      "name": "Subodhh Sharma",
+      "platform": "twitter",
+      "url": "https://x.com/subodhhsharma",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:18:51.904322+00:00"
+    },
+    "twitter:kshitijtarey": {
+      "name": "Kshitij Tarey",
+      "platform": "twitter",
+      "url": "https://x.com/kshitijtarey",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:02.109655+00:00"
+    },
+    "twitter:Chinmayi": {
+      "name": "Chinmayi Sripaada",
+      "platform": "twitter",
+      "url": "https://x.com/Chinmayi",
+      "emails": [
+        "teamchinmayisripada@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T08:19:06.079512+00:00"
+    },
+    "twitter:dalermehndi": {
+      "name": "Daler Mehndi",
+      "platform": "twitter",
+      "url": "https://x.com/dalermehndi",
+      "emails": [
+        "mails@dalermehndi.com"
+      ],
+      "scraped_at": "2026-11-18T08:19:11.952254+00:00"
+    },
+    "twitter:AditiShankarofl": {
+      "name": "Aditi Shankar",
+      "platform": "twitter",
+      "url": "https://x.com/AditiShankarofl",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:17.075326+00:00"
+    },
+    "twitter:ANI": {
+      "name": "ANI",
+      "platform": "twitter",
+      "url": "https://x.com/ANI",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:22.818500+00:00"
+    },
+    "twitter:menongautham": {
+      "name": "Gauthamvasudevmenon",
+      "platform": "twitter",
+      "url": "https://x.com/menongautham",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:27.220281+00:00"
+    },
+    "twitter:SudhishKamath": {
+      "name": "Sudhish Kamath",
+      "platform": "twitter",
+      "url": "https://x.com/SudhishKamath",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:34.932240+00:00"
+    },
+    "twitter:tuneyjohn": {
+      "name": "Tuney John",
+      "platform": "twitter",
+      "url": "https://x.com/tuneyjohn",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:48.416035+00:00"
+    },
+    "twitter:arya_offl": {
+      "name": "Arya",
+      "platform": "twitter",
+      "url": "https://x.com/arya_offl",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:53.296118+00:00"
+    },
+    "twitter:campaign_india": {
+      "name": "Campaign India",
+      "platform": "twitter",
+      "url": "https://x.com/campaign_india",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:19:58.228573+00:00"
+    },
+    "twitter:arrahman": {
+      "name": "A.R.Rahman",
+      "platform": "twitter",
+      "url": "https://x.com/arrahman",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:20:01.982082+00:00"
+    },
+    "youtube:UC7n3PRU-2c5kw7pPqP3Iv_g": {
+      "name": "divoindie",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UC7n3PRU-2c5kw7pPqP3Iv_g",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:20:30.594489+00:00"
+    },
+    "youtube:AjaySingha": {
+      "name": "Ajay Singha",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@AjaySingha",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:20:36.161609+00:00"
+    },
+    "youtube:HanuDixit": {
+      "name": "Hanu Dixit",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@HanuDixit",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:20:40.670695+00:00"
+    },
+    "youtube:UCBzRNetz7eOSqcAdNXhPZPA": {
+      "name": "Pehchan Music",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCBzRNetz7eOSqcAdNXhPZPA",
+      "emails": [
+        "contact@pehchanmusic.com"
+      ],
+      "scraped_at": "2026-11-18T08:20:46.066629+00:00"
+    },
+    "youtube:AGNIBAND": {
+      "name": "AGNI",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@AGNIBAND",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:20:50.652037+00:00"
+    },
+    "youtube:RupakTiary": {
+      "name": "Rupak Tiary",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@RupakTiary",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:20:57.792683+00:00"
+    },
+    "youtube:UC0nY1NJ5tRYtzTITOjIRozA": {
+      "name": "PRATSOFFICIAL",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UC0nY1NJ5tRYtzTITOjIRozA",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:21:04.873694+00:00"
+    },
+    "youtube:UCtfTMQdUb8UxrmZ3_XqZ7BA": {
+      "name": "MaliManojMusic",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCtfTMQdUb8UxrmZ3_XqZ7BA",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:21:09.647637+00:00"
+    },
+    "youtube:UCFrSuaLC8q0ef56pY_YQ3VQ": {
+      "name": "Suzonn",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCFrSuaLC8q0ef56pY_YQ3VQ",
+      "emails": [
+        "suzonnmusic@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T08:21:14.720554+00:00"
+    },
+    "youtube:UCkpVJhzrVqv3uSuO80itBLA": {
+      "name": "rocKsun",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCkpVJhzrVqv3uSuO80itBLA",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:21:19.266537+00:00"
+    },
+    "youtube:King": {
+      "name": "King",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@King",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:21:23.805477+00:00"
+    },
+    "instagram:roopx_official": {
+      "name": "Rupesh Kumar",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/roopx_official/",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:22:12.720098+00:00"
+    },
+    "instagram:abhinandan_gupta__": {
+      "name": "Abhinandan Gupta/ Tera Abhi 🎤",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/abhinandan_gupta__/",
+      "emails": [
+        "abmusicofficial95@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T08:22:23.901576+00:00"
+    },
+    "instagram:varshajamwalofficial": {
+      "name": "Varsha Jamwal",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/varshajamwalofficial/",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:22:34.754251+00:00"
+    },
+    "instagram:singer_lakhyajit_manki": {
+      "name": "Singer. Lakhyajit Manki",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/singer_lakhyajit_manki/",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:22:46.244306+00:00"
+    },
+    "instagram:gippygrewal": {
+      "name": "𝗚𝗶𝗽𝗽𝘆 𝗚𝗿𝗲𝘄𝗮𝗹",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/gippygrewal/",
+      "emails": [
+        "teamgippygrewal@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T08:22:57.229102+00:00"
+    },
+    "instagram:anujrehan_music": {
+      "name": "Anuj rehan",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/anujrehan_music/",
+      "emails": [
+        "info.anujrehanmusic@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T08:23:08.495239+00:00"
+    },
+    "twitter:IndiaToday": {
+      "name": "IndiaToday",
+      "platform": "twitter",
+      "url": "https://x.com/IndiaToday",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:24:35.400882+00:00"
+    },
+    "twitter:Venommusik": {
+      "name": "VENOM",
+      "platform": "twitter",
+      "url": "https://x.com/Venommusik",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:24:39.550910+00:00"
+    },
+    "twitter:anitaondemand": {
+      "name": "anita",
+      "platform": "twitter",
+      "url": "https://x.com/anitaondemand",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:33:58.616232+00:00"
+    },
+    "twitter:dhanushkraja": {
+      "name": "Dhanush",
+      "platform": "twitter",
+      "url": "https://x.com/dhanushkraja",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:34:04.213740+00:00"
+    },
+    "twitter:iamjohnylever": {
+      "name": "Johny Lever",
+      "platform": "twitter",
+      "url": "https://x.com/iamjohnylever",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:34:11.739997+00:00"
+    },
+    "youtube:UCUHmHEeWjiTqiHvyeMYk9vg": {
+      "name": "Achurjya Borpatra Official",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCUHmHEeWjiTqiHvyeMYk9vg",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:34:43.949874+00:00"
+    },
+    "instagram:officialdurbabanerjee": {
+      "name": "Durba Banerjee",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/officialdurbabanerjee/",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:35:31.476594+00:00"
+    },
+    "instagram:richabharradwaj": {
+      "name": "Richa Bharradwaj",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/richabharradwaj/",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:35:42.866489+00:00"
+    },
+    "youtube:UCB1lnXfEjwtfLYwZSadksrA": {
+      "name": "YouTube Music",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCB1lnXfEjwtfLYwZSadksrA",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:39:49.061325+00:00"
+    },
+    "youtube:Freebot_": {
+      "name": "freebot",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@Freebot_",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:39:52.948102+00:00"
+    },
+    "youtube:UChk0IxOyv4owBJg_IfurDkA": {
+      "name": "Mad 4 Music",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UChk0IxOyv4owBJg_IfurDkA",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:39:56.840538+00:00"
+    },
+    "spotify:4nJT5rtfq2jIi1Zj0LTrX6": {
+      "name": "Vaibhav Santosh Naik",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4nJT5rtfq2jIi1Zj0LTrX6",
+      "emails": [],
+      "scraped_at": "2026-11-18T08:52:22.981612+00:00"
+    },
+    "spotify:1h6t1bUfe8qvRv7XQSX5AB": {
+      "name": "sumit mandal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1h6t1bUfe8qvRv7XQSX5AB",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:02:02.989197+00:00"
+    },
+    "spotify:4X4tVz2IQIfLEutcAAQozF": {
+      "name": "Kanhiya Mittal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4X4tVz2IQIfLEutcAAQozF",
+      "emails": [
+        "kanhiyamittaloffice@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:02:28.947555+00:00"
+    },
+    "spotify:6idRN2qAGaH9cf8k6lFGv5": {
+      "name": "SAAR",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6idRN2qAGaH9cf8k6lFGv5",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:02:33.520850+00:00"
+    },
+    "spotify:5X7EH73imjovMSD7MkG4Lt": {
+      "name": "Jakir Aktar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5X7EH73imjovMSD7MkG4Lt",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:02:56.145624+00:00"
+    },
+    "spotify:7DOlczRunHxyzGkPQ2osGq": {
+      "name": "H.R.Khai",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7DOlczRunHxyzGkPQ2osGq",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:03:16.907074+00:00"
+    },
+    "spotify:51M0ILt5TTQIxsgWqxtcJ7": {
+      "name": "Kumar Nishant",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/51M0ILt5TTQIxsgWqxtcJ7",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:03:25.041377+00:00"
+    },
+    "spotify:0HhKOaSELeoquf6ZGGsATO": {
+      "name": "chambalguy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0HhKOaSELeoquf6ZGGsATO",
+      "emails": [
+        "chambalguy@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:03:47.085431+00:00"
+    },
+    "spotify:78AxyT76MjA1IMtTvVey2E": {
+      "name": "Nitin Ramesh Raut",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/78AxyT76MjA1IMtTvVey2E",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:03:55.103160+00:00"
+    },
+    "spotify:2r1ih39aTLanfDb1Qa9NAt": {
+      "name": "Sunil Tiu",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2r1ih39aTLanfDb1Qa9NAt",
+      "emails": [
+        "suniltiu01@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:04:01.707333+00:00"
+    },
+    "spotify:72kSBMzotCFI8YzgUCAuIl": {
+      "name": "Paali Music",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/72kSBMzotCFI8YzgUCAuIl",
+      "emails": [
+        "paali.inquirywindow@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:04:17.560149+00:00"
+    },
+    "spotify:72QshxPSmBRX0uxwPczFnJ": {
+      "name": "Tapas Biswas",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/72QshxPSmBRX0uxwPczFnJ",
+      "emails": [
+        "tapas.biswas.co.in@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:04:42.491471+00:00"
+    },
+    "spotify:2oSONSC9zQ4UonDKnLqksx": {
+      "name": "Atif Aslam",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2oSONSC9zQ4UonDKnLqksx",
+      "emails": [
+        "info.atifaslam@gmail.com",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:05:07.201471+00:00"
+    },
+    "spotify:77MQhYJ01hRivFGS5hXjTY": {
+      "name": "Nachiketa Chakraborty",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/77MQhYJ01hRivFGS5hXjTY",
+      "emails": [
+        "agunpakhi@aminachiketa.com"
+      ],
+      "scraped_at": "2026-11-18T10:05:36.329027+00:00"
+    },
+    "spotify:5LZ894xYE9MG1sal0gjt5L": {
+      "name": "Anupam Roy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5LZ894xYE9MG1sal0gjt5L",
+      "emails": [
+        "aroyfloyd@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:06:03.767625+00:00"
+    },
+    "spotify:0Ahr09338e83AAdBbPXZQ4": {
+      "name": "Subhranil Ghosh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0Ahr09338e83AAdBbPXZQ4",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:06:28.679101+00:00"
+    },
+    "spotify:68NFE9XuCsHoL8lWzFNrut": {
+      "name": "Ankit Sharma",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/68NFE9XuCsHoL8lWzFNrut",
+      "emails": [
+        "124ankitsharma@gmail.com",
+        "music.ankitsharma21@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:06:44.351872+00:00"
+    },
+    "spotify:1DYZAMFzLj64clrOzfHHmX": {
+      "name": "PRIYA",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1DYZAMFzLj64clrOzfHHmX",
+      "emails": [
+        "officialpriiya13@gmail.com",
+        "priya.gooyall@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:06:58.525658+00:00"
+    },
+    "spotify:1zZcqUyJd0IwoNcL8jHRdO": {
+      "name": "Mitul Rathava",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1zZcqUyJd0IwoNcL8jHRdO",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:07:34.896962+00:00"
+    },
+    "spotify:3hdhrl8W62k4wpAjELmcX3": {
+      "name": "Akhil aravindh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3hdhrl8W62k4wpAjELmcX3",
+      "emails": [],
+      "scraped_at": "2026-11-18T10:07:53.572734+00:00"
+    },
+    "spotify:112Nfjgd7Us5d8NpRafvOw": {
+      "name": "Mukesh Khulbe",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/112Nfjgd7Us5d8NpRafvOw",
+      "emails": [
+        "mr.mukeshkhulbe@gmail.com"
+      ],
+      "scraped_at": "2026-11-18T10:08:14.495778+00:00"
+    },
+    "spotify:1MPTJeQJDDTLbg9eR7Zcrz": {
+      "name": "Amar Noorie",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1MPTJeQJDDTLbg9eR7Zcrz",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:14:46.457502+00:00"
+    },
+    "spotify:1IJDGm2l9nGCqJixuC8uux": {
+      "name": "Rohit Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1IJDGm2l9nGCqJixuC8uux",
+      "emails": [
+        "support@push.fm"
+      ],
+      "scraped_at": "2026-11-25T07:15:06.634036+00:00"
+    },
+    "spotify:0IOJyZSSqmto4oze5nSCo0": {
+      "name": "Bombay Vikings",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0IOJyZSSqmto4oze5nSCo0",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:15:17.733730+00:00"
+    },
+    "spotify:5CkXpHBRyDRr8jjYKWf2sE": {
+      "name": "Sagarika Sarma",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5CkXpHBRyDRr8jjYKWf2sE",
+      "emails": [
+        "sagarikasarma99.ss14@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:15:24.972702+00:00"
+    },
+    "spotify:5rQoBDKFnd1n6BkdbgVaRL": {
+      "name": "Guru Randhawa",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL",
+      "emails": [
+        "name@company.com"
+      ],
+      "scraped_at": "2026-11-25T07:15:33.704684+00:00"
+    },
+    "spotify:2mWXUf1FQlJbwlFgwJdcWc": {
+      "name": "Aryans",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2mWXUf1FQlJbwlFgwJdcWc",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:15:37.613067+00:00"
+    },
+    "spotify:56SjZARoEvag3RoKWIb16j": {
+      "name": "B Praak",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/56SjZARoEvag3RoKWIb16j",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:15:45.189255+00:00"
+    },
+    "spotify:1cXjeY6DeuvHqOLioXcHZk": {
+      "name": "Shubha Mudgal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1cXjeY6DeuvHqOLioXcHZk",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:15:56.315927+00:00"
+    },
+    "spotify:5f4QpKfy7ptCHwTqspnSJI": {
+      "name": "Neha Kakkar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5f4QpKfy7ptCHwTqspnSJI",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:16:03.960755+00:00"
+    },
+    "spotify:6AwwLwgIsTIXZ8kHWaZUj5": {
+      "name": "Sandesh Shandilya",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6AwwLwgIsTIXZ8kHWaZUj5",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:16:14.612606+00:00"
+    },
+    "spotify:4Wil7eB65FIL818mwO5dIc": {
+      "name": "Abhijeet Sawant",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4Wil7eB65FIL818mwO5dIc",
+      "emails": [
+        "abhijeetsawant73@yahoo.com",
+        "team.abhijeetsawant@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:16:36.783665+00:00"
+    },
+    "spotify:1eZS9tmup5gEujYw3L9CPb": {
+      "name": "Kowshik Saha",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1eZS9tmup5gEujYw3L9CPb",
+      "emails": [
+        "contact@kowshiksaha.com",
+        "enquiriesteamkowshiksaha@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:16:59.180034+00:00"
+    },
+    "spotify:5NAfCC6rcaEULklQ7FCFcF": {
+      "name": "MR ISHAN JACK",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5NAfCC6rcaEULklQ7FCFcF",
+      "emails": [
+        "kansmusicgroup@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:17:18.390958+00:00"
+    },
+    "spotify:4ITkqBlf5eoVCOFwsJCnqo": {
+      "name": "Harrdy Sandhu",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4ITkqBlf5eoVCOFwsJCnqo",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:17:37.489999+00:00"
+    },
+    "spotify:60T6ZurnBHSI5qzwg8kd4a": {
+      "name": "TRiGi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/60T6ZurnBHSI5qzwg8kd4a",
+      "emails": [
+        "info@soundbetter.com",
+        "trigimusic@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:18:05.942782+00:00"
+    },
+    "spotify:2cdukNqEfEWuFupQIfjen8": {
+      "name": "Derby Tomhills",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2cdukNqEfEWuFupQIfjen8",
+      "emails": [
+        "info@soundbetter.com"
+      ],
+      "scraped_at": "2026-11-25T07:18:29.351074+00:00"
+    },
+    "spotify:759QiRQCMliwkrJqosHbmm": {
+      "name": "Silk Route",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/759QiRQCMliwkrJqosHbmm",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:18:33.198246+00:00"
+    },
+    "spotify:2k66ibJfgMigF5QWqUgLyR": {
+      "name": "OAFF",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2k66ibJfgMigF5QWqUgLyR",
+      "emails": [
+        "kabeerkathpalia@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:18:51.103209+00:00"
+    },
+    "spotify:7rH3S7xMKRVSr0JrpqTUIZ": {
+      "name": "Models",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7rH3S7xMKRVSr0JrpqTUIZ",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:18:54.461606+00:00"
+    },
+    "spotify:6Su8cDtdUZ1Uvo5qmYk7xg": {
+      "name": "Czó",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6Su8cDtdUZ1Uvo5qmYk7xg",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:19:03.167578+00:00"
+    },
+    "spotify:2XxwISl75ci55rgUswJmzI": {
+      "name": "Uday Kiran Banoth",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2XxwISl75ci55rgUswJmzI",
+      "emails": [
+        "udaykiranbanothmusic@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:19:21.650088+00:00"
+    },
+    "spotify:21nDnfVlobfPqlgcZ5mH4I": {
+      "name": "Stuart Matthew",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/21nDnfVlobfPqlgcZ5mH4I",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:19:29.560792+00:00"
+    },
+    "spotify:46j107vFTErwY2SDJbIAhW": {
+      "name": "Hsevras Edrok",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/46j107vFTErwY2SDJbIAhW",
+      "emails": [
+        "contact@hsevrasedrok.com",
+        "collab@hsevrasedrok.com"
+      ],
+      "scraped_at": "2026-11-25T07:19:53.128972+00:00"
+    },
+    "spotify:4PULA4EFzYTrxYvOVlwpiQ": {
+      "name": "Sidhu Moose Wala",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ",
+      "emails": [
+        "info@sidhumoosewala.net",
+        "claims@allianz-assistance.ca",
+        "customer.help@ticketmaster.com.au"
+      ],
+      "scraped_at": "2026-11-25T07:20:19.605535+00:00"
+    },
+    "spotify:2Sw4dNokvWTGmDnrKL019k": {
+      "name": "Prithviraj Pilania",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2Sw4dNokvWTGmDnrKL019k",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:20:22.743754+00:00"
+    },
+    "spotify:7zFBW2JxM4bgTTKxCRcS8Q": {
+      "name": "Hiphop Tamizha",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q",
+      "emails": [
+        "manager@hiphoptamizha.com"
+      ],
+      "scraped_at": "2026-11-25T07:20:42.674169+00:00"
+    },
+    "spotify:7uIbLdzzSEqnX0Pkrb56cR": {
+      "name": "Yo Yo Honey Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR",
+      "emails": [
+        "management@yoyohoneysingh.co.in"
+      ],
+      "scraped_at": "2026-11-25T07:21:01.302671+00:00"
+    },
+    "spotify:1jXFRp4614WZlih5QJ51RS": {
+      "name": "Aniket Raturi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1jXFRp4614WZlih5QJ51RS",
+      "emails": [
+        "lakshya@evoforlife.com"
+      ],
+      "scraped_at": "2026-11-25T07:21:32.046373+00:00"
+    },
+    "spotify:44MExITkekSElQQqu8r1DH": {
+      "name": "Pr4ntik",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/44MExITkekSElQQqu8r1DH",
+      "emails": [
+        "pr4ntik@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:22:04.493572+00:00"
+    },
+    "spotify:3EhQIVHF9ddORwND0lgqAO": {
+      "name": "Eleven Eleven",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3EhQIVHF9ddORwND0lgqAO",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:22:17.390688+00:00"
+    },
+    "spotify:4nVa6XlBFlIkF6msW57PHp": {
+      "name": "Hanumankind",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4nVa6XlBFlIkF6msW57PHp",
+      "emails": [
+        "info@umusic.com",
+        "ashish@imaginaryfrnds.com",
+        "ro@imaginaryfrnds.com"
+      ],
+      "scraped_at": "2026-11-25T07:22:31.047134+00:00"
+    },
+    "spotify:2hbYHGP33vdMYXULbpsKaP": {
+      "name": "thatlofiguy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2hbYHGP33vdMYXULbpsKaP",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:22:45.252491+00:00"
+    },
+    "spotify:5NsBzVY2BsZHWk0WVjqEej": {
+      "name": "MC Manmeet Kaur",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5NsBzVY2BsZHWk0WVjqEej",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:22:52.003183+00:00"
+    },
+    "spotify:6dEPBnVxrmEFosH17ZmMo8": {
+      "name": "Sachin Pandit",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6dEPBnVxrmEFosH17ZmMo8",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:23:00.750441+00:00"
+    },
+    "spotify:1ce1xUG4mzAwgvwFF30eHU": {
+      "name": "Shan Emcee",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1ce1xUG4mzAwgvwFF30eHU",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:23:19.960163+00:00"
+    },
+    "spotify:54QveaJeGQsf0783I52FzJ": {
+      "name": "Spitfire",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/54QveaJeGQsf0783I52FzJ",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:23:26.242416+00:00"
+    },
+    "spotify:4AK6F7OLvEQ5QYCBNiQWHq": {
+      "name": "One Direction",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4AK6F7OLvEQ5QYCBNiQWHq",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:23:46.991268+00:00"
+    },
+    "spotify:3Ww4TDXkJUl2Y5d363LwYT": {
+      "name": "Srxn Aman",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3Ww4TDXkJUl2Y5d363LwYT",
+      "emails": [
+        "srxnamanmusic@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:23:57.522310+00:00"
+    },
+    "spotify:6yZIMRBmAHdrstkuapdrc0": {
+      "name": "LUXID AXID",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6yZIMRBmAHdrstkuapdrc0",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:24:11.593530+00:00"
+    },
+    "spotify:7mi7aIPvemoO8F2idbft8R": {
+      "name": "RAPresent",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7mi7aIPvemoO8F2idbft8R",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:24:22.760199+00:00"
+    },
+    "spotify:43H2bU3Tpcw29Ndd0J5P7B": {
+      "name": "Hardeep Grewal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/43H2bU3Tpcw29Ndd0J5P7B",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:24:29.602389+00:00"
+    },
+    "spotify:3PbkSdpJnYRF18jau74b7R": {
+      "name": "Abdullah Siddiqui",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3PbkSdpJnYRF18jau74b7R",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:24:39.721580+00:00"
+    },
+    "spotify:3VTyfeI9gzK3uIBnqRkRqd": {
+      "name": "Maazii",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3VTyfeI9gzK3uIBnqRkRqd",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:24:55.862628+00:00"
+    },
+    "spotify:5ae0R7HeSgdU65m7AdT4tX": {
+      "name": "havfaith",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5ae0R7HeSgdU65m7AdT4tX",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:25:05.550356+00:00"
+    },
+    "spotify:5JTojE2BKKKI7582A6zy6y": {
+      "name": "MK The Cynic",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5JTojE2BKKKI7582A6zy6y",
+      "emails": [
+        "info.maymuind@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:25:19.032790+00:00"
+    },
+    "spotify:1yraXwXFQ7TWljCiHGsA3s": {
+      "name": "Koalres",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1yraXwXFQ7TWljCiHGsA3s",
+      "emails": [
+        "kingkoalres@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:25:33.987157+00:00"
+    },
+    "spotify:2i1Sm6KCGynVL4RRFo1fr7": {
+      "name": "InternalEye",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2i1Sm6KCGynVL4RRFo1fr7",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:25:41.895532+00:00"
+    },
+    "spotify:1Ec9p7QQOFswoHqgpwGDyR": {
+      "name": "Starbøy Ansh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1Ec9p7QQOFswoHqgpwGDyR",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:25:48.139558+00:00"
+    },
+    "spotify:5Rl5qGAr0mWbk52t1G0Ywn": {
+      "name": "BYG BLAZE",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5Rl5qGAr0mWbk52t1G0Ywn",
+      "emails": [
+        "bygblaze@gmail.com",
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:26:09.022341+00:00"
+    },
+    "spotify:14KMBTdxViuRFZOkp0SE2i": {
+      "name": "Shone Samual",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/14KMBTdxViuRFZOkp0SE2i",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:26:15.591003+00:00"
+    },
+    "spotify:2zjUaqomKZKmXmBSo0vUmH": {
+      "name": "Rohit Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2zjUaqomKZKmXmBSo0vUmH",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:34:18.408432+00:00"
+    },
+    "spotify:52ZsxKAntX079bxVhQhcUw": {
+      "name": "Prithwish Adhikary",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/52ZsxKAntX079bxVhQhcUw",
+      "emails": [
+        "info@soundbetter.com"
+      ],
+      "scraped_at": "2026-11-25T07:34:41.089741+00:00"
+    },
+    "spotify:6QQ6yoVr9tDmTg4FFvjXxB": {
+      "name": "Parth Gadhavi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6QQ6yoVr9tDmTg4FFvjXxB",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:34:44.886968+00:00"
+    },
+    "spotify:3cTTLrPF4YuQ6YQoOYbYjX": {
+      "name": "RONINCLOUD",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3cTTLrPF4YuQ6YQoOYbYjX",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:35:31.963676+00:00"
+    },
+    "spotify:6FFAgFS23gCKWvMpuTEOxy": {
+      "name": "Ps Saifi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6FFAgFS23gCKWvMpuTEOxy",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:35:39.990111+00:00"
+    },
+    "spotify:26rCJ3G5XL8dhk4POsQ2pp": {
+      "name": "STOIC K",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/26rCJ3G5XL8dhk4POsQ2pp",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:35:49.597720+00:00"
+    },
+    "spotify:0fjyWomk8kfuPCZpbktsFO": {
+      "name": "Yag Wulfric",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0fjyWomk8kfuPCZpbktsFO",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:36:03.419088+00:00"
+    },
+    "spotify:3mQBpAOMWYqAZyxtyeo4Lo": {
+      "name": "KC & The Sunshine Band",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo",
+      "emails": [
+        "info@kcsbonline.com"
+      ],
+      "scraped_at": "2026-11-25T07:36:34.592831+00:00"
+    },
+    "spotify:2W6JEglcLHFJkD4uwqhhCn": {
+      "name": "Dasagriva",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2W6JEglcLHFJkD4uwqhhCn",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:36:45.877144+00:00"
+    },
+    "spotify:1FKXCUPjJ4AzqAzyzjk9RM": {
+      "name": "Arun Adhikari",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1FKXCUPjJ4AzqAzyzjk9RM",
+      "emails": [
+        "info@soundbetter.com",
+        "arunrelease@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:37:38.652828+00:00"
+    },
+    "spotify:6Fa72BkonOFdvuTRC4gnND": {
+      "name": "Harshmxjb",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6Fa72BkonOFdvuTRC4gnND",
+      "emails": [
+        "support@push.fm"
+      ],
+      "scraped_at": "2026-11-25T07:38:01.169186+00:00"
+    },
+    "spotify:2a1ts2wPvq6Vif1x7KJV7a": {
+      "name": "Lady Kash",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2a1ts2wPvq6Vif1x7KJV7a",
+      "emails": [
+        "greetings@akashik.co"
+      ],
+      "scraped_at": "2026-11-25T07:38:26.521747+00:00"
+    },
+    "spotify:4ejQ2m0ZDqCOPUGCxkJrVu": {
+      "name": "MD Beats",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4ejQ2m0ZDqCOPUGCxkJrVu",
+      "emails": [
+        "14zrecords@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:38:46.308551+00:00"
+    },
+    "spotify:54GI46cjIf0fywgEx2ZOSD": {
+      "name": "Parth Siddhpura",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/54GI46cjIf0fywgEx2ZOSD",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:39:03.610247+00:00"
+    },
+    "spotify:6d6Z0RJq5c7JIQoyk7DrWY": {
+      "name": "the boring kish",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6d6Z0RJq5c7JIQoyk7DrWY",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:39:21.339712+00:00"
+    },
+    "spotify:1CXhrTSyVUSvFOHhlKGzkK": {
+      "name": "CYAN",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1CXhrTSyVUSvFOHhlKGzkK",
+      "emails": [
+        "cyandreamspr@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:39:31.648965+00:00"
+    },
+    "spotify:70n6d2A0BjYZUZEa88iyyx": {
+      "name": "Mizta Decoder",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/70n6d2A0BjYZUZEa88iyyx",
+      "emails": [
+        "14zrecords@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:39:47.939107+00:00"
+    },
+    "spotify:3Hr7yZC7BZVIYCLsQ19JTa": {
+      "name": "Hariya Ji",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3Hr7yZC7BZVIYCLsQ19JTa",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:40:00.297676+00:00"
+    },
+    "spotify:4uE9TgBW0AaPDHL1qYbtd0": {
+      "name": "Ravi Shankar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4uE9TgBW0AaPDHL1qYbtd0",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:40:12.097559+00:00"
+    },
+    "spotify:3FEd0qHPFOgcpfw7bCXB4x": {
+      "name": "Zubin Mehta",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3FEd0qHPFOgcpfw7bCXB4x",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:40:27.177712+00:00"
+    },
+    "spotify:1mYsTxnqsietFxj1OgoGbG": {
+      "name": "A.R. Rahman",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG",
+      "emails": [
+        "arrmanagement23@arrstudios.com",
+        "ashna@arrstudios.com"
+      ],
+      "scraped_at": "2026-11-25T07:40:50.809735+00:00"
+    },
+    "spotify:7ywhPDogjcsQ0Kb7R8VWn9": {
+      "name": "K. V. Narayanaswamy",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7ywhPDogjcsQ0Kb7R8VWn9",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:41:02.842499+00:00"
+    },
+    "spotify:2wPsNCwhEGb0KvChZ5DD52": {
+      "name": "K. J. Yesudas",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:41:14.839703+00:00"
+    },
+    "spotify:7CozfB3IEACZpAelpwkUon": {
+      "name": "Hariprasad Chaurasia",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7CozfB3IEACZpAelpwkUon",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:41:26.091338+00:00"
+    },
+    "spotify:35NVYJXOwkjY8bpul6OBQl": {
+      "name": "M. S. Subbulakshmi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/35NVYJXOwkjY8bpul6OBQl",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:41:38.374437+00:00"
+    },
+    "spotify:6DDCjHWtL6jTl1B5wG8tF6": {
+      "name": "Zakir Hussain",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6DDCjHWtL6jTl1B5wG8tF6",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:41:52.093414+00:00"
+    },
+    "spotify:3ehCEIDusX13qf207bFKGS": {
+      "name": "Pandit Shivkumar Sharma",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3ehCEIDusX13qf207bFKGS",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:42:03.888231+00:00"
+    },
+    "spotify:6vvIQFcpGLIum7HYhYwNx0": {
+      "name": "Pandit Jasraj",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6vvIQFcpGLIum7HYhYwNx0",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:42:11.722857+00:00"
+    },
+    "spotify:5OTt6O4Q22YsqZDaWV6FqC": {
+      "name": "Bombay Jayashri",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5OTt6O4Q22YsqZDaWV6FqC",
+      "emails": [
+        "listeningtolife@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:42:34.392719+00:00"
+    },
+    "spotify:7IoToRbsm2yDlrPKL2jb5N": {
+      "name": "Aruna Sairam",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7IoToRbsm2yDlrPKL2jb5N",
+      "emails": [
+        "arunasairamoffice@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:42:45.243231+00:00"
+    },
+    "spotify:4vC2GtOXDzAfthZ4gnFowC": {
+      "name": "U. Srinivas",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4vC2GtOXDzAfthZ4gnFowC",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:42:57.640184+00:00"
+    },
+    "spotify:4OTsinUjquvK195Hgs3u8I": {
+      "name": "Dr. M. Balamuralikrishna",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4OTsinUjquvK195Hgs3u8I",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:43:19.708665+00:00"
+    },
+    "spotify:7ieM2QOG3mf89WSTAfGvu1": {
+      "name": "Nikhil Banerjee",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7ieM2QOG3mf89WSTAfGvu1",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:43:31.268682+00:00"
+    },
+    "spotify:5MHTQcUQIhxhZdB6Glwmmk": {
+      "name": "Pandit Bhimsen Joshi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5MHTQcUQIhxhZdB6Glwmmk",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:43:53.702196+00:00"
+    },
+    "spotify:1QvyquqkuuwUzdszyoKIy4": {
+      "name": "Haricharan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:44:00.950308+00:00"
+    },
+    "spotify:0mV4UQ0gHg59AAUtg968pX": {
+      "name": "Unnikrishnan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0mV4UQ0gHg59AAUtg968pX",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:44:09.484105+00:00"
+    },
+    "spotify:1gluErp8xTWWbjs6kh3Qjb": {
+      "name": "Debashish Bhattacharya",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1gluErp8xTWWbjs6kh3Qjb",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:44:20.894144+00:00"
+    },
+    "spotify:2BtkOvKNQUqyBvK5pnSx3P": {
+      "name": "Ronu Majumdar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2BtkOvKNQUqyBvK5pnSx3P",
+      "emails": [
+        "ronumajumdar@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:44:40.008021+00:00"
+    },
+    "spotify:4SY41gazmsCCMk9OYB9ep0": {
+      "name": "Shujaat Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4SY41gazmsCCMk9OYB9ep0",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:44:50.946266+00:00"
+    },
+    "spotify:44fsYdSKufcABzfrTQ3jV9": {
+      "name": "Girija Devi",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/44fsYdSKufcABzfrTQ3jV9",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:45:02.446755+00:00"
+    },
+    "spotify:5Y99HxXDOgGQ6diwjV7HDj": {
+      "name": "Alla Rakha",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5Y99HxXDOgGQ6diwjV7HDj",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:45:10.314139+00:00"
+    },
+    "spotify:6W1YoudRbtmvymApgIb238": {
+      "name": "Baluji Shrivastav",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6W1YoudRbtmvymApgIb238",
+      "emails": [
+        "baluji@baluji.com",
+        "euphonictrancer@gmail.com",
+        "sh52na@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:45:47.229250+00:00"
+    },
+    "spotify:79iXBDwJoeVZZSe1AV7ta7": {
+      "name": "Kadri Gopalnath",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/79iXBDwJoeVZZSe1AV7ta7",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:46:00.824884+00:00"
+    },
+    "spotify:6f0r4f55uhbvfEHPsOys0k": {
+      "name": "Ram Narayan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6f0r4f55uhbvfEHPsOys0k",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:46:13.459562+00:00"
+    },
+    "spotify:2T00kymg8YKLwaiMebcjab": {
+      "name": "P. Leela",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2T00kymg8YKLwaiMebcjab",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:46:25.368433+00:00"
+    },
+    "spotify:66vrmYfYjnbimFfeICtiRO": {
+      "name": "Bade Ghulam Ali Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/66vrmYfYjnbimFfeICtiRO",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:46:37.112760+00:00"
+    },
+    "spotify:1cw8NspBF8JctQm5rpn3pv": {
+      "name": "Rashid Khan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1cw8NspBF8JctQm5rpn3pv",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:46:40.657252+00:00"
+    },
+    "spotify:4nZmnoNMkDwdutbWCJhL22": {
+      "name": "Kumar Gandharva",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4nZmnoNMkDwdutbWCJhL22",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:46:49.520377+00:00"
+    },
+    "spotify:6caUPzMY65rQ7qk9yw2xDq": {
+      "name": "Shruti Sadolikar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6caUPzMY65rQ7qk9yw2xDq",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:46:55.946509+00:00"
+    },
+    "spotify:0tLjWOxzh42O8gr0nFzv45": {
+      "name": "Kishori Amonkar",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0tLjWOxzh42O8gr0nFzv45",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:47:04.290180+00:00"
+    },
+    "spotify:3fQeAT5Oo93bKRwmOWo5HM": {
+      "name": "JayB Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3fQeAT5Oo93bKRwmOWo5HM",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:48:10.162524+00:00"
+    },
+    "spotify:7F5LO6TFFBGkRhsQdCcLVm": {
+      "name": "Noor",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7F5LO6TFFBGkRhsQdCcLVm",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:48:16.112222+00:00"
+    },
+    "spotify:63QHbwCDdJ50C72D4ojeo1": {
+      "name": "Rito Riba",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/63QHbwCDdJ50C72D4ojeo1",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:48:20.810165+00:00"
+    },
+    "spotify:7IbxsPdlYelceWNyHAor55": {
+      "name": "Banjaare",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7IbxsPdlYelceWNyHAor55",
+      "emails": [
+        "teambanjaare@spectalmanagement.com"
+      ],
+      "scraped_at": "2026-11-25T07:48:27.967437+00:00"
+    },
+    "spotify:3l1qBa4ZTuNfYOap9WGbDQ": {
+      "name": "Duha Shah",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3l1qBa4ZTuNfYOap9WGbDQ",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:48:38.006455+00:00"
+    },
+    "spotify:0XJhSQDMo9icqFKA2uFIu5": {
+      "name": "Magic",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0XJhSQDMo9icqFKA2uFIu5",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:48:41.542015+00:00"
+    },
+    "spotify:7JuTOJ6xkgM1RScWRrbCOT": {
+      "name": "Manna Music",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7JuTOJ6xkgM1RScWRrbCOT",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:49:01.576802+00:00"
+    },
+    "spotify:0wEpmOl5l4V1PijK15QuDj": {
+      "name": "Girik Aman",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0wEpmOl5l4V1PijK15QuDj",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:49:07.094840+00:00"
+    },
+    "spotify:5BV3XWhzrMbTilXPfoMaOD": {
+      "name": "Sabar Koti",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/5BV3XWhzrMbTilXPfoMaOD",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:49:15.712144+00:00"
+    },
+    "spotify:3Q10GP2eLMD5yS7sczpwju": {
+      "name": "Sabaat Batin",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3Q10GP2eLMD5yS7sczpwju",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:49:24.866472+00:00"
+    },
+    "spotify:30Y7JOpiNgAGEhnkYPdI1P": {
+      "name": "Talvin Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/30Y7JOpiNgAGEhnkYPdI1P",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:49:33.702334+00:00"
+    },
+    "spotify:2oBG74gAocPMFv6Ij9ykdo": {
+      "name": "Seedhe Maut",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo",
+      "emails": [
+        "bookings@azadirecords.com",
+        "mo@azadirecords.com",
+        "mo@dl91era.com"
+      ],
+      "scraped_at": "2026-11-25T07:49:51.036262+00:00"
+    },
+    "spotify:0LQ1FsIhva2XqXl2N9p1pa": {
+      "name": "Lokay Palwaliya",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0LQ1FsIhva2XqXl2N9p1pa",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:49:59.500099+00:00"
+    },
+    "spotify:6zO1dZ40fTZ5hY9NnnRJSk": {
+      "name": "yung kai",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6zO1dZ40fTZ5hY9NnnRJSk",
+      "emails": [
+        "prods.kai@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:50:27.289072+00:00"
+    },
+    "spotify:4E5oyNFcB3uXLkLdjYmP9Z": {
+      "name": "Neha Bhasin",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4E5oyNFcB3uXLkLdjYmP9Z",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:50:36.068836+00:00"
+    },
+    "spotify:433RQky1bQVcNrYhHdsLIu": {
+      "name": "Preet Harpal",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/433RQky1bQVcNrYhHdsLIu",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:50:52.274971+00:00"
+    },
+    "spotify:78sIlhMniFgXlOrNWnPtIl": {
+      "name": "Tegi Pannu",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/78sIlhMniFgXlOrNWnPtIl",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:51:05.328021+00:00"
+    },
+    "spotify:0Pk4JEXgC64RBmovnQDZ27": {
+      "name": "Jogja Hip Hop Foundation",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0Pk4JEXgC64RBmovnQDZ27",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:51:16.843043+00:00"
+    },
+    "spotify:3Y7RZ31TRPVadSFVy1o8os": {
+      "name": "H.E.R.",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os",
+      "emails": [
+        "jeanine@mbkentertainment.com",
+        "misha@mbkentertainment.com"
+      ],
+      "scraped_at": "2026-11-25T07:54:44.285998+00:00"
+    },
+    "spotify:1oGaz4k3dCQmX9lAqiBUaM": {
+      "name": "Inderjeet Singh",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/1oGaz4k3dCQmX9lAqiBUaM",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:54:52.355811+00:00"
+    },
+    "spotify:64DvMieEUCdrYKmEIhDt8G": {
+      "name": "Arjan Dhillon",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/64DvMieEUCdrYKmEIhDt8G",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:55:07.639136+00:00"
+    },
+    "spotify:62mCohf6aiF3nryWghwCxM": {
+      "name": "Ghulam Ali",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/62mCohf6aiF3nryWghwCxM",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:55:15.213547+00:00"
+    },
+    "spotify:7fX89Mc17QvFNurNhmkkwr": {
+      "name": "Seth Walker",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/7fX89Mc17QvFNurNhmkkwr",
+      "emails": [
+        "info@calabromusicmedia.com",
+        "ccarney@wixenmusic.com",
+        "logan@odyssey-touring.com"
+      ],
+      "scraped_at": "2026-11-25T07:55:28.699479+00:00"
+    },
+    "spotify:6pU5oz09VUYtnFTd4P1Mxn": {
+      "name": "Ranjit Bawa",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6pU5oz09VUYtnFTd4P1Mxn",
+      "emails": [
+        "ranjitbawaofficial@hotmail.com",
+        "info.ranjitbawa@gmail.com",
+        "ranjitbawaofficial@hotmail.co.uk"
+      ],
+      "scraped_at": "2026-11-25T07:55:47.734599+00:00"
+    },
+    "spotify:6LArUyIoMiHmDvvOAsE2cd": {
+      "name": "Dream",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6LArUyIoMiHmDvvOAsE2cd",
+      "emails": [
+        "stuart.huff@shirthitsthefan.com",
+        "support@dreambranding.com"
+      ],
+      "scraped_at": "2026-11-25T07:56:50.944000+00:00"
+    },
+    "spotify:3JsHnjpbhX4SnySpvpa9DK": {
+      "name": "V",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/3JsHnjpbhX4SnySpvpa9DK",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:56:59.056841+00:00"
+    },
+    "spotify:2RQXRUsr4IW1f3mKyKsy4B": {
+      "name": "Noah Kahan",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B",
+      "emails": [
+        "noahkahan@umgstores.com"
+      ],
+      "scraped_at": "2026-11-25T07:57:24.577536+00:00"
+    },
+    "spotify:6P5NO5hzJbuOqSdyPB7SJM": {
+      "name": "Ashe",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM",
+      "emails": [],
+      "scraped_at": "2026-11-25T07:57:54.407163+00:00"
+    },
+    "spotify:0EmeFodog0BfCgMzAIvKQp": {
+      "name": "Shakira",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp",
+      "emails": [
+        "contact@globalcitizen.org"
+      ],
+      "scraped_at": "2026-11-25T07:58:25.977863+00:00"
+    },
+    "spotify:4N3FuPNpAmrGElnYmbJFYF": {
+      "name": "Massore",
+      "platform": "spotify",
+      "url": "https://open.spotify.com/artist/4N3FuPNpAmrGElnYmbJFYF",
+      "emails": [
+        "asxvmprobertest@gmail.com",
+        "smart.journey.prober@gmail.com"
+      ],
+      "scraped_at": "2026-11-25T07:58:41.103170+00:00"
+    }
+  }
+}

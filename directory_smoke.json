@@ -1,0 +1,635 @@
+{
+  "source": "musicbrainz",
+  "candidates": [
+    {
+      "platform": "spotify",
+      "id": "41Nu7NgAj9rJxjj7JDuXrV",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/41Nu7NgAj9rJxjj7JDuXrV",
+      "name": "Peter Cat Recording Co.",
+      "snippet": "",
+      "matched_query": "musicbrainz:indie pop",
+      "genres": [
+        "indian jazz fusion",
+        "indie pop",
+        "jazz pop"
+      ],
+      "mbid": "6e0e0dca-d124-48d7-86e4-567280d83d32",
+      "enrichment": {
+        "name": "Peter Cat Recording Co.",
+        "socials": [
+          "https://www.instagram.com/petercatrecordingco/",
+          "https://www.facebook.com/petercatrecordingco",
+          "https://www.youtube.com/@pcrcmusic"
+        ],
+        "emails": [
+          {
+            "email": "dhruv@pagalhaina.com",
+            "role": "personal",
+            "score": 35,
+            "sources": [
+              {
+                "platform": "facebook_page_email",
+                "url": "https://www.facebook.com/petercatrecordingco",
+                "context": "page_email"
+              },
+              {
+                "platform": "facebook_about",
+                "url": "https://www.facebook.com/petercatrecordingco",
+                "context": "text"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "bio": "Peter Cat Recording Co. was formed in 2010. Imagined as a radio station from the near future or a vinyl from the distant past, their true identity transcends any single genre or classification. The music speaks for itself, and each song lives in its own universe. \n\nHaving built a loyal fan base worldwide with their critically acclaimed albums, Portrait of a Time and Bismillah, they have performed across multiple continents, with groundbreaking sold-out tours in North America, U.K., Europe, Australia &amp; India.\n\n2024 will see the release of their forthcoming album BETA, a painting of the living and the lived. \n\nPCRC is Suryakant Sawhney on vocals and guitars, Karan Singh on drums, Dhruv Bhola on bass and samples, Rohit Gupta on keys and trumpet, and Kartik Sundareshan on guitars and trumpet.",
+        "monthly_listeners": 339363,
+        "world_rank": null,
+        "genres": [
+          "indian jazz fusion",
+          "indie pop",
+          "jazz pop"
+        ],
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "41Nu7NgAj9rJxjj7JDuXrV",
+            "name": "Peter Cat Recording Co.",
+            "biography": "Peter Cat Recording Co. was formed in 2010. Imagined as a radio station from the near future or a vinyl from the distant past, their true identity transcends any single genre or classification. The music speaks for itself, and each song lives in its own universe. \n\nHaving built a loyal fan base worldwide with their critically acclaimed albums, Portrait of a Time and Bismillah, they have performed across multiple continents, with groundbreaking sold-out tours in North America, U.K., Europe, Australia &amp; India.\n\n2024 will see the release of their forthcoming album BETA, a painting of the living and the lived. \n\nPCRC is Suryakant Sawhney on vocals and guitars, Karan Singh on drums, Dhruv Bhola on bass and samples, Rohit Gupta on keys and trumpet, and Kartik Sundareshan on guitars and trumpet.",
+            "monthly_listeners": 339363,
+            "followers": 290171,
+            "world_rank": null
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "dhruv@pagalhaina.com",
+              "role": "personal",
+              "score": 35,
+              "sources": [
+                {
+                  "platform": "facebook_page_email",
+                  "url": "https://www.facebook.com/petercatrecordingco",
+                  "context": "page_email"
+                },
+                {
+                  "platform": "facebook_about",
+                  "url": "https://www.facebook.com/petercatrecordingco",
+                  "context": "text"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "41Nu7NgAj9rJxjj7JDuXrV",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "petercatrecordingco",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "petercatrecordingco",
+              "status": "ok",
+              "emails_found": 2
+            },
+            "twitter": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Twitter/X link on Spotify profile"
+            },
+            "youtube": {
+              "handle": "@pcrcmusic",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 1,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "http://pcrc.in/tour",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        },
+        "tier": "mid",
+        "relevant": true,
+        "relevance_reason": "339,363 monthly listeners (mid-tier)"
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "6xlrAAgxcRlgCXnbg2hcFc",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/6xlrAAgxcRlgCXnbg2hcFc",
+      "name": "The Yellow Diary",
+      "snippet": "",
+      "matched_query": "musicbrainz:indie pop",
+      "genres": [
+        "pop",
+        "indie pop"
+      ],
+      "mbid": "caf3ccac-35c7-4ca4-8043-e84b7924ea6d",
+      "enrichment": {
+        "name": "The Yellow Diary",
+        "socials": [
+          "https://www.instagram.com/theyellowdiary/",
+          "https://www.facebook.com/theyellowdiary.india",
+          "https://x.com/tydtheband",
+          "https://www.youtube.com/@TheYellowDiary"
+        ],
+        "emails": [
+          {
+            "email": "arjun.shah@sharkandink.com",
+            "role": "personal",
+            "score": 35,
+            "sources": [
+              {
+                "platform": "facebook_page_email",
+                "url": "https://www.facebook.com/theyellowdiary.india",
+                "context": "page_email"
+              }
+            ],
+            "rank": 1
+          },
+          {
+            "email": "tydontour@gmail.com",
+            "role": "personal",
+            "score": 16,
+            "sources": [
+              {
+                "platform": "linkinbio",
+                "url": "https://beacons.ai/icwftourtickets",
+                "context": "html"
+              }
+            ],
+            "rank": 2
+          }
+        ],
+        "location": null,
+        "bio": "Formed in 2015; The Yellow Diary is a musical collective based out of Mumbai. \nThe members hail from varied backgrounds, but have one thing in common -- their passion for music. \nWith a blend of electronic music and rock, they are touted to be a compositional powerhouse. \nThe Yellow Diary are not bound by preconceived notions of genre and are looking to carve out a niché sound for themselves yet stay relatable to a global audience.",
+        "monthly_listeners": 343114,
+        "world_rank": null,
+        "genres": [
+          "pop",
+          "indie pop"
+        ],
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "6xlrAAgxcRlgCXnbg2hcFc",
+            "name": "The Yellow Diary",
+            "biography": "Formed in 2015; The Yellow Diary is a musical collective based out of Mumbai. \nThe members hail from varied backgrounds, but have one thing in common -- their passion for music. \nWith a blend of electronic music and rock, they are touted to be a compositional powerhouse. \nThe Yellow Diary are not bound by preconceived notions of genre and are looking to carve out a niché sound for themselves yet stay relatable to a global audience.",
+            "monthly_listeners": 343114,
+            "followers": 301124,
+            "world_rank": null
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "arjun.shah@sharkandink.com",
+              "role": "personal",
+              "score": 35,
+              "sources": [
+                {
+                  "platform": "facebook_page_email",
+                  "url": "https://www.facebook.com/theyellowdiary.india",
+                  "context": "page_email"
+                }
+              ],
+              "rank": 1
+            },
+            {
+              "email": "tydontour@gmail.com",
+              "role": "personal",
+              "score": 16,
+              "sources": [
+                {
+                  "platform": "linkinbio",
+                  "url": "https://beacons.ai/icwftourtickets",
+                  "context": "html"
+                }
+              ],
+              "rank": 2
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "6xlrAAgxcRlgCXnbg2hcFc",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "theyellowdiary",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "theyellowdiary.india",
+              "status": "ok",
+              "emails_found": 1
+            },
+            "twitter": {
+              "handle": "tydtheband",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@TheYellowDiary",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 1
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://beacons.ai/icwftourtickets",
+              "status": "ok",
+              "emails": 1
+            },
+            {
+              "url": "http://tr.ee/kahekahe",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://laylo.com/theyellowdiary/m/aus2026",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        },
+        "tier": "mid",
+        "relevant": true,
+        "relevance_reason": "343,114 monthly listeners (mid-tier)"
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "7bGcTdqpFyXBpqxJEbW5Rs",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/7bGcTdqpFyXBpqxJEbW5Rs",
+      "name": "Remo Singh",
+      "snippet": "",
+      "matched_query": "musicbrainz:indie folk",
+      "genres": [
+        "indie rock",
+        "indie pop",
+        "indie folk",
+        "r&b"
+      ],
+      "mbid": "1ec0e7d1-d8cb-4683-8c0b-2d0b318d44e0",
+      "enrichment": {
+        "name": "Remo singh",
+        "socials": [
+          "https://www.instagram.com/remo__singh/",
+          "https://www.facebook.com/remo.singh.902604",
+          "https://x.com/RemoSin14",
+          "https://www.youtube.com/@RemoSingh"
+        ],
+        "emails": [
+          {
+            "email": "contact@remosingh.in",
+            "role": "general",
+            "score": 35,
+            "sources": [
+              {
+                "platform": "mailto",
+                "url": "https://remosingh.in/contact.html",
+                "context": "mailto"
+              }
+            ],
+            "rank": 1
+          },
+          {
+            "email": "hemantremo@gmail.com",
+            "role": "personal",
+            "score": 20,
+            "sources": [
+              {
+                "platform": "youtube_description",
+                "url": "https://www.youtube.com/channel/UCoDY2u_ZsAofTe92li6zXdg",
+                "context": "text"
+              }
+            ],
+            "rank": 2
+          }
+        ],
+        "location": null,
+        "bio": "Remo Singh | Independent Singer, Songwriter &amp; Composer.\nCreating soulful music that connects straight from the heart.\nFollow for original songs and musical journeys.",
+        "monthly_listeners": 87,
+        "world_rank": null,
+        "genres": [
+          "indie rock",
+          "indie pop",
+          "indie folk",
+          "r&b"
+        ],
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "7bGcTdqpFyXBpqxJEbW5Rs",
+            "name": "Remo singh",
+            "biography": "Remo Singh | Independent Singer, Songwriter &amp; Composer.\nCreating soulful music that connects straight from the heart.\nFollow for original songs and musical journeys.",
+            "monthly_listeners": 87,
+            "followers": 694,
+            "world_rank": null
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "contact@remosingh.in",
+              "role": "general",
+              "score": 35,
+              "sources": [
+                {
+                  "platform": "mailto",
+                  "url": "https://remosingh.in/contact.html",
+                  "context": "mailto"
+                }
+              ],
+              "rank": 1
+            },
+            {
+              "email": "hemantremo@gmail.com",
+              "role": "personal",
+              "score": 20,
+              "sources": [
+                {
+                  "platform": "youtube_description",
+                  "url": "https://www.youtube.com/channel/UCoDY2u_ZsAofTe92li6zXdg",
+                  "context": "text"
+                }
+              ],
+              "rank": 2
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "7bGcTdqpFyXBpqxJEbW5Rs",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "remo__singh",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "remo.singh.902604",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "twitter": {
+              "handle": "RemoSin14",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@RemoSingh",
+              "status": "ok",
+              "emails_found": 1,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 1
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://remosingh.in",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://remosingh.in/about.html",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://remosingh.in/contact.html",
+              "status": "ok",
+              "emails": 1
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        },
+        "tier": "emerging",
+        "relevant": true,
+        "relevance_reason": "87 monthly listeners (emerging)"
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "0HhKOaSELeoquf6ZGGsATO",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/0HhKOaSELeoquf6ZGGsATO",
+      "name": "Chambalguy",
+      "snippet": "Not to be confused with somanshu of Jaane Kaise",
+      "matched_query": "musicbrainz:indie folk",
+      "genres": [
+        "singer-songwriter",
+        "soft rock",
+        "indie folk",
+        "indian indie"
+      ],
+      "mbid": "7df5348f-6108-41a3-9b00-cb2a4191e3dd",
+      "enrichment": {
+        "name": "chambalguy",
+        "socials": [
+          "https://www.instagram.com/chambalguymusic/",
+          "https://www.facebook.com/Chambalguymusic",
+          "https://x.com/chambalguymusic",
+          "https://www.youtube.com/@chambalguy"
+        ],
+        "emails": [
+          {
+            "email": "chambalguy@gmail.com",
+            "role": "personal",
+            "score": 20,
+            "sources": [
+              {
+                "platform": "youtube_description",
+                "url": "https://www.youtube.com/channel/UCeCtKBgg-VPwj_rCBnVcuDg",
+                "context": "text"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "bio": "Chambalguy is Somanshu Agarwal, a singer-songwriter from Gwalior, currently based in Pune. He taught himself guitar on a borrowed instrument during his engineering degree, recorded his first song in 2015, quit a stable job to chase music, survived the fall, got an MBA, rebuilt his life, and came back to make more music anyway. His songs are about what that journey actually feels like. Heartbreaks, hope, failure, and the stubborn refusal to stop moving. Indie folk, raw acoustic, and rock with honest, cryptic lyrics that reward repeated listening.\n\nLatest Album: Ufaan (2025). \n\nFeatured by Rock Street Journal for EP yaqeen (2023).\n\nStart with Chalein.",
+        "monthly_listeners": 44,
+        "world_rank": null,
+        "genres": [
+          "singer-songwriter",
+          "soft rock",
+          "indie folk",
+          "indian indie"
+        ],
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "0HhKOaSELeoquf6ZGGsATO",
+            "name": "chambalguy",
+            "biography": "Chambalguy is Somanshu Agarwal, a singer-songwriter from Gwalior, currently based in Pune. He taught himself guitar on a borrowed instrument during his engineering degree, recorded his first song in 2015, quit a stable job to chase music, survived the fall, got an MBA, rebuilt his life, and came back to make more music anyway. His songs are about what that journey actually feels like. Heartbreaks, hope, failure, and the stubborn refusal to stop moving. Indie folk, raw acoustic, and rock with honest, cryptic lyrics that reward repeated listening.\n\nLatest Album: Ufaan (2025). \n\nFeatured by Rock Street Journal for EP yaqeen (2023).\n\nStart with Chalein.",
+            "monthly_listeners": 44,
+            "followers": 922,
+            "world_rank": null
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "chambalguy@gmail.com",
+              "role": "personal",
+              "score": 20,
+              "sources": [
+                {
+                  "platform": "youtube_description",
+                  "url": "https://www.youtube.com/channel/UCeCtKBgg-VPwj_rCBnVcuDg",
+                  "context": "text"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "0HhKOaSELeoquf6ZGGsATO",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "chambalguymusic",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "Chambalguymusic",
+              "status": "error",
+              "error": "facebook: page 'Chambalguymusic' not found"
+            },
+            "twitter": {
+              "handle": "chambalguymusic",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@chambalguy",
+              "status": "ok",
+              "emails_found": 1,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 1,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "http://chambalguy.com",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        },
+        "tier": "emerging",
+        "relevant": true,
+        "relevance_reason": "44 monthly listeners (emerging)"
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "78AxyT76MjA1IMtTvVey2E",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/78AxyT76MjA1IMtTvVey2E",
+      "name": "Nitin Ramesh Raut",
+      "snippet": "Indian music composer, Singer, lyricist & producer",
+      "matched_query": "musicbrainz:indie folk",
+      "genres": [
+        "indie folk",
+        "acid jazz",
+        "ghazal",
+        "modern classical",
+        "semi-classical",
+        "sufi rock",
+        "indo-classical"
+      ],
+      "mbid": "d871375e-017f-46c2-8320-3cf8e4747f0d",
+      "enrichment": {
+        "name": "Nitin Ramesh Raut",
+        "socials": [
+          "https://www.youtube.com/@UCJfkq9O4jGGblMpJ3jRNmfw"
+        ],
+        "emails": [
+          {
+            "email": "asxvmprobertest@gmail.com",
+            "role": "personal",
+            "score": 16,
+            "sources": [
+              {
+                "platform": "website",
+                "url": "https://support.google.com/youtube/answer/7636475?visit_id=639305157313901335-2948508234&p=sub_to_oac&rd=1",
+                "context": "html"
+              }
+            ],
+            "rank": 1
+          },
+          {
+            "email": "smart.journey.prober@gmail.com",
+            "role": "personal",
+            "score": 16,
+            "sources": [
+              {
+                "platform": "website",
+                "url": "https://support.google.com/youtube/answer/7636475?visit_id=639305157313901335-2948508234&p=sub_to_oac&rd=1",
+                "context": "html"
+              }
+            ],
+            "rank": 2
+          }
+        ],
+        "location": null,
+        "bio": 

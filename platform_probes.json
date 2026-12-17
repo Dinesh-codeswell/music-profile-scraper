@@ -1,0 +1,194 @@
+[
+  {
+    "name": "musicbrainz",
+    "ok": true,
+    "payload": {
+      "name": "Prateek Kuhad",
+      "id": "810b210f-b461-4f02-aff2-dff91196147e",
+      "country": "IN",
+      "disambiguation": null,
+      "url_relations": []
+    },
+    "duration_s": 1.09,
+    "note": "free keyless API; verified URL relationships (homepage/socials/streaming)"
+  },
+  {
+    "name": "wikidata",
+    "ok": true,
+    "payload": {
+      "count": 5,
+      "sample": [
+        {
+          "name": "Bob Dylan",
+          "instagram": "bobdylan",
+          "website": "https://www.bobdylan.com/"
+        },
+        {
+          "name": "Kate Bush",
+          "instagram": "KateBushMusic",
+          "website": "https://www.katebush.com/"
+        },
+        {
+          "name": "Stevie Wonder",
+          "instagram": "StevieWonder",
+          "website": "http://www.steviewonder.net"
+        },
+        {
+          "name": "Charlie Chaplin",
+          "instagram": "ChaplinOfficial",
+          "website": "https://www.charliechaplin.com"
+        },
+        {
+          "name": "Julio Bashmore",
+          "instagram": "juliobashmore",
+          "website": null
+        }
+      ]
+    },
+    "duration_s": 0.3,
+    "note": "free SPARQL; verified musicians w/ Instagram (P2002) + official site (P856)"
+  },
+  {
+    "name": "deezer",
+    "ok": true,
+    "payload": {
+      "count": 1,
+      "sample": [
+        {
+          "name": "Prateek Kuhad",
+          "nb_fan": 3484,
+          "id": 5208987
+        }
+      ]
+    },
+    "duration_s": 0.37,
+    "note": "free keyless API; verification/disambiguation + fan counts (no email/links)"
+  },
+  {
+    "name": "jiosaavn",
+    "ok": false,
+    "payload": {
+      "status": 404,
+      "html_chars": 64383,
+      "artist_links": [
+        "/artist/akshay-kumar-songs/ZZntYtxiAAM",
+        "/artist/arijit-singh-songs/LlRWpHzy3Hk",
+        "/artist/emraan-hashmi-songs/M4ByRDEAbdI",
+        "/artist/kishore-kumar-songs/yMoPyl3ZzyY",
+        "/artist/lata-mangeshkar-songs/FCtl69DObYg"
+      ],
+      "emails": []
+    },
+    "duration_s": 0.48,
+    "note": "Indian streaming; huge indie coverage; check JS-render vs static"
+  },
+  {
+    "name": "boxout.fm",
+    "ok": true,
+    "payload": {
+      "status": 200,
+      "html_chars": 4291,
+      "show_links": [],
+      "emails": []
+    },
+    "duration_s": 0.76,
+    "note": "Indian indie online radio; shows/artist pages"
+  },
+  {
+    "name": "beatstars",
+    "ok": true,
+    "payload": {
+      "status": 200,
+      "html_chars": 54859,
+      "emails": []
+    },
+    "duration_s": 0.13,
+    "note": "producer marketplace; public profiles carry contact/socials (probe root)"
+  },
+  {
+    "name": "ko-fi",
+    "ok": true,
+    "payload": {
+      "status": 200,
+      "html_chars": 69546,
+      "emails": []
+    },
+    "duration_s": 0.07,
+    "note": "creator pages; public about + links + sometimes email (probe root)"
+  },
+  {
+    "name": "bluesky",
+    "ok": true,
+    "payload": {
+      "count": 3,
+      "sample": [
+        {
+          "handle": "prateekwaghre.com",
+          "displayName": "Prateek Waghre",
+          "description": "Sometimes ambivalent/ignorant|\n Digital Rights/Public Policy Researcher (technology)| \npast: Exec. Director @internetfre"
+        },
+        {
+          "handle": "prateekbuch.bsky.social",
+          "displayName": "Prateek Buch",
+          "description": "Dad, public servant, sports nut. Making better use of data to deliver better outcomes, keen to see how this app works ou"
+        },
+        {
+          "handle": "prateekpankaj.bsky.social",
+          "displayName": "Prateek Pankaj",
+          "description": "PhD candidate, South Asian History, Heidelberg University, working on Indian socialism\nInterested in histories and polit"
+        }
+      ]
+    },
+    "duration_s": 1.16,
+    "note": "free public AppView API; bios carry links/email; growing indie presence"
+  },
+  {
+    "name": "telegram_preview",
+    "ok": true,
+    "payload": {
+      "status": 200,
+      "html_chars": 142390,
+      "message_blocks": 21,
+      "emails": []
+    },
+    "duration_s": 0.74,
+    "note": "t.me/s/<channel> public preview (no login); music promo channels post contacts"
+  },
+  {
+    "name": "genius",
+    "ok": true,
+    "payload": {
+      "status": 200,
+      "html_chars": 234517,
+      "artist_links": []
+    },
+    "duration_s": 0.96,
+    "note": "verified artist pages + bios + links (reference signal)"
+  },
+  {
+    "name": "discogs",
+    "ok": true,
+    "payload": {
+      "status": 200,
+      "html_chars": 161434,
+      "artist_links": [
+        "/artist/4921477-Prateek-Kuhad"
+      ]
+    },
+    "duration_s": 0.7,
+    "note": "artist pages + links + sometimes contact (may block bots)"
+  },
+  {
+    "name": "shazam",
+    "ok": false,
+    "payload": {
+      "status": 404,
+      "html_chars": 135621,
+      "artist_links": []
+    },
+    "duration_s": 0.2,
+    "note": "verified artist pages; links to streaming/socials"
+  }
+]
+
+== 10/12 probes accessible (free public surfaces).

@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=560, initial-scale=1" />
+  <link rel="stylesheet" href="../epk-profile/components/engagement-panel/_ig-tokens.css" />
+  <title>Frontend · IG engagement panel · Arijit Singh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --epk-blue: #0037ff;
+      --epk-blue-75: rgba(0, 55, 255, 0.75);
+      --epk-blue-10: rgba(0, 55, 255, 0.1);
+      --epk-ink: #222222;
+      --epk-body: #828282;
+      --epk-faint: #bdbdbd;
+      --epk-surface: #f9f9f9;
+      --epk-white: #ffffff;
+      --epk-border-light: #e3e6f0;
+      --board-lh: 140%;
+      --ig:#E1306C;
+      --ig-dark:#831C4F;
+      --ig-lined:rgba(225, 48, 108, 0.12);
+      --font-sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+      --radius:12px;
+      --shadow:none;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+
+    body{
+      font-family:var(--font-sans);
+      background:var(--surface);
+      color:var(--ink);
+      -webkit-font-smoothing:antialiased;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      overflow-x:hidden;
+    }
+
+    .panel{
+      width:100%;
+      max-width:560px;
+      background:var(--surface);
+      border:2px solid var(--ink);
+      border-radius:0;
+      box-shadow:none;
+      overflow:hidden;
+      margin:0 auto;
+      box-sizing:border-box;
+    }
+
+    /* ===== IG PLATFORM HEADER ===== */
+    /* Platform identity accent kept distinct from app tokens (ink/paper system).
+       Structural tokens (border, shadow, radius, card) map to the app system.
+       Pill color (Instagram magenta) is a platform identity cue, not a token. */
+    .ig-head{
+      padding:18px 24px;
+      background:linear-gradient(135deg,#f09433,#dc2743);
+      position:relative;
+      overflow:hidden;
+    }
+    .ig-head::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(
+        to bottom,
+        rgba(0,0,0,.35) 0%,
+        rgba(0,0,0,.10) 50%,
+        rgba(0,0,0,0) 100%
+      );
+      pointer-events:none;
+    }
+    .ig-head *{
+      position:relative;
+    }
+
+    /* ===== HEADER ===== */
+    .ig-header{
+      padding:20px 24px 26px;
+      background:var(--surface);
+      position:relative;
+    }
+
+    .ig-profile{
+      display:flex;
+      gap:16px;
+      align-items:flex-end;
+      position:relative;
+    }
+
+    .ig-avatar{
+      width:64px;
+      height:64px;
+      border-radius:50%;
+      border:2px solid var(--ink);
+      overflow:hidden;
+      flex:none;
+      box-shadow:none;
+    }
+
+    .ig-avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .ig-identity{
+      flex:1;
+      min-width:0;
+    }
+
+    .ig-name{
+      font-size:20px;
+      font-weight:700;
+      line-height:1.15;
+      color:var(--ink);
+      letter-spacing:-0.02em;
+      text-transform:uppercase;
+    }
+
+    .ig-handle{
+      font-size:13px;
+      color:var(--body);
+      margin-top:2px;
+    }
+
+    .ig-followers{
+      font-size:13px;
+      color:var(--body);
+      margin-top:2px;
+    }
+
+    .ig-name-row{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      flex-wrap:nowrap;
+    }
+
+    .ig-name{
+      font-size:18px;
+      font-weight:600;
+      color:#fff;
+      line-height:22px;
+    }
+
+    .ig-verified{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:20px;
+      height:20px;
+      background:#fff;
+      border-radius:50%;
+    }
+
+    .ig-verified svg{
+      width:12px;
+      height:12px;
+      fill:#0095f6;
+    }
+
+    .ig-handle{
+      font-size:13px;
+      color:rgba(255,255,255,.85);
+      margin-top:2px;
+      line-height:16px;
+    }
+
+    .ig-followers{
+      display:flex;
+      align-items:baseline;
+      gap:6px;
+      margin-top:6px;
+    }
+
+    .ig-followers-num{
+      font-size:16px;
+      font-weight:600;
+      color:#fff;
+    }
+
+    .ig-followers-label{
+      font-size:12px;
+      color:rgba(255,255,255,.8);
+    }
+
+    .ig-bio{
+      margin-top:8px;
+      font-size:14px;
+      color:#fff;
+      line-height:18px;
+      max-width:90%;
+    }
+
+    .ig-category{
+      display:inline-block;
+      margin-top:7px;
+      padding:2px 9px;
+      background:rgba(255,255,255,.22);
+      border:1px solid rgba(255,255,255,.35);
+      border-radius:999px;
+      font-size:10px;
+      font-weight:700;
+      color:#fff;
+      text-transform:uppercase;
+      letter-spacing:0.04em;
+      line-height:15px;
+    }
+
+    /* ===== BODY ===== */
+    .ig-body{
+      padding:18px 24px 16px;
+    }
+
+    .ig-stat-row{
+      display:flex;
+      gap:22px;
+      padding:11px 0;
+      border-bottom:1px solid var(--line);
+      flex-wrap:nowrap;
+      align-items:center;
+    }
+    .ig-stat-row:last-child{
+      border-bottom:none;
+    }
+    .ig-stat-row .stat-cell{
+      display:flex;
+      align-items:center;
+      gap:6px;
+      font-size:13px;
+      color:var(--ink);
+      font-weight:600;
+      white-space:nowrap;
+      overflow:visible;
+    }
+    .ig-stat-row .stat-cell svg{
+      width:14px;
+      height:14px;
+      flex:none;
+      fill:none;
+      stroke:var(--ink);
+      stroke-width:2;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+    .ig-stat-row .stat-cell .stat-val{
+      font-size:13px;
+      color:var(--body);
+      white-space:nowrap;
+      overflow:visible;
+    }
+
+    .ig-stat{
+      display:flex;
+      flex-direction:column;
+      gap:1px;
+    }
+
+    .ig-stat-val{
+      font-size:20px;
+      font-weight:700;
+      color:var(--ink);
+      line-height:1.1;
+      letter-spacing:-0.02em;
+    }
+
+    .ig-stat-val .unit{
+      font-size:11px;
+      font-weight:600;
+      color:var(--soft);
+      margin-left:1px;
+    }
+
+    .ig-stat-lbl{
+      font-size:10px;
+      color:var(--soft);
+      line-height:13px;
+      text-transform:uppercase;
+      letter-spacing:0.04em;
+      font-weight:700;
+    }
+
+    /* ===== ENGAGEMENT SECTION ===== */
+    .engage-section{
+      margin-top:18px;
+    }
+
+    .engage-section-head{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      margin-bottom:10px;
+    }
+
+    .engage-section-title{
+      font-size:12px;
+      font-weight:700;
+      color:var(--ink);
+      text-transform:uppercase;
+      letter-spacing:0.05em;
+    }
+
+    .engage-section-link{
+      font-size:11px;
+      color:var(--blue);
+      text-decoration:none;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:0.04em;
+    }
+
+    .engage-section-link:hover{
+      text-decoration:underline;
+    }
+
+    .engage-cards{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+    }
+
+    .engage-card{
+      background:var(--surface);
+      border-right:1px solid var(--line);
+      padding:14px 14px 12px;
+      display:flex;
+      flex-direction:column;
+      gap:3px;
+    }
+
+    .engage-card:last-child{
+      border-right:none;
+    }
+
+    .engage-card .v{
+      font-size:24px;
+      font-weight:700;
+      color:var(--ink);
+      line-height:1.1;
+      letter-spacing:-0.02em;
+    }
+
+    .engage-card .v small{
+      font-size:12px;
+      font-weight:600;
+      color:var(--soft);
+      margin-left:1px;
+    }
+
+    .engage-card .v .pct{
+      font-size:14px;
+      font-weight:700;
+      color:var(--blue);
+      margin-left:1px;
+    }
+
+    .engage-card .k{
+      font-size:10px;
+      font-weight:700;
+      color:var(--soft);
+      text-transform:uppercase;
+      letter-spacing:0.05em;
+      line-height:13px;
+    }
+
+    .engage-card.highlight{
+      background:#fff8e6;
+      border-left:3px solid var(--blue);
+    }
+
+    .engage-footnote{
+      margin-top:8px;
+      font-size:10px;
+      color:var(--soft);
+      line-height:14px;
+      text-transform:uppercase;
+      letter-spacing:0.03em;
+    }
+
+    .engage-footnote b{
+      color:var(--ink);
+      font-weight:700;
+    }
+
+    /* ===== RECENT POSTS ===== */
+    .recent-posts{
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+
+    .ig-post{
+      display:flex;
+      gap:12px;
+      padding:10px;
+      background:var(--tint);
+      border-radius:var(--radius);
+      transition:background .2s;
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .ig-post:hover{
+      background:#e6eaf2;
+    }
+
+    .ig-post-thumb{
+      width:64px;
+      height:64px;
+      border-radius:6px;
+      overflow:hidden;
+      flex:none;
+      background:#cfd4dd;
+      position:relative;
+      border:1px solid var(--line);
+    }
+
+    .ig-post-thumb img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .ig-post-play{
+      position:absolute;
+      bottom:4px;
+      right:4px;
+      width:18px;
+      height:18px;
+      background:rgba(0,0,0,.72);
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      box-shadow:0 1px 2px rgba(0,0,0,.3);
+    }
+
+    .ig-post-play svg{
+      width:9px;
+      height:9px;
+      fill:#fff;
+    }
+
+    .ig-post-duration{
+      position:absolute;
+      bottom:4px;
+      left:4px;
+      background:rgba(0,0,0,.72);
+      color:#fff;
+      font-size:9px;
+      font-weight:600;
+      padding:1px 4px;
+      border-radius:3px;
+      letter-spacing:0.02em;
+    }
+
+    .ig-post-info{
+      flex:1;
+      min-width:0;
+    }
+
+    .ig-post-caption{
+      font-size:13px;
+      color:var(--ink);
+      font-weight:600;
+      line-height:16px;
+      margin-bottom:4px;
+      display:-webkit-box;
+      -webkit-line-clamp:2;
+      -webkit-box-orient:vertical;
+      overflow:hidden;
+      text-transform:uppercase;
+      letter-spacing:-0.01em;
+    }
+
+    .ig-post-meta{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      font-size:11px;
+      color:var(--soft);
+      text-transform:uppercase;
+      letter-spacing:0.03em;
+    }
+
+    .ig-post-stat{
+      display:inline-flex;
+      align-items:center;
+      gap:5px;
+    }
+
+    .ig-post-stat svg{
+      width:11px;
+      height:11px;
+      fill:var(--soft);
+      flex:none;
+    }
+
+    .ig-post-stat b{
+      font-weight:700;
+      color:var(--ink);
+      font-size:12px;
+    }
+
+    .ig-post-link{
+      margin-top:6px;
+      font-size:11px;
+      color:var(--blue);
+      text-decoration:none;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:0.04em;
+    }
+
+    .ig-post-link:hover{
+      text-decoration:underline;
+    }
+
+    .ig-pinned{
+      border-left:3px solid var(--blue);
+      background:#e9eef9;
+    }
+
+    .ig-pinned-chip{
+      display:inline-block;
+      margin-bottom:4px;
+      padding:1px 6px;
+      border:1px solid var(--blue);
+      border-radius:999px;
+      font-size:9px;
+      font-weight:700;
+      color:var(--blue);
+      text-transform:uppercase;
+      letter-spacing:0.05em;
+    }
+
+    /* ===== EXTERNAL LINK ===== */
+    .ig-ext-link{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      background:var(--tint);
+      border-radius:10px;
+      margin-top:16px;
+      font-size:12px;
+      color:var(--ink);
+      text-decoration:none;
+    }
+
+    .ig-ext-link:hover{
+      background:#dde3ee;
+    }
+
+    .ig-ext-link svg{
+      width:16px;
+      height:16px;
+      fill:var(--blue);
+      flex-shrink:0;
+    }
+
+    /* ===== FOOTER ===== */
+    .ig-footer{
+      padding:12px 24px;
+      background:var(--tint);
+      border-top:1px solid var(--line);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:11px;
+      color:var(--soft);
+    }
+
+    .ig-footer-updated{
+      display:flex;
+      align-items:center;
+      gap:4px;
+    }
+
+    .ig-footer-updated svg{
+      width:12px;
+      height:12px;
+      fill:var(--soft);
+    }
+
+    .ig-footer-source{
+      display:flex;
+      align-items:center;
+      gap:6px;
+    }
+
+    .ig-footer-source svg{
+      width:12px;
+      height:12px;
+      fill:var(--soft);
+    }
+
+    .ig-footer-source a{
+      color:var(--blue);
+      text-decoration:none;
+    }
+
+    .ig-footer-source a:hover{
+      text-decoration:underline;
+    }
+
+    /* ===== EXTERNAL LINK + FOOTER ===== */
+    .ig-ext-link{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      padding:9px 14px;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      margin-top:16px;
+      font-size:12px;
+      color:var(--ink);
+      text-decoration:none;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:0.03em;
+    }
+
+    .ig-ext-link svg{
+      width:15px;
+      height:15px;
+      fill:var(--blue);
+      flex:none;
+    }
+
+    .ig-ext-link:hover{
+      background:#eef1f7;
+      border-color:#c9d1df;
+    }
+
+    .ig-footer{
+      padding:11px 24px;
+      background:var(--surface);
+      border-top:1px solid var(--line);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:11px;
+      color:var(--soft);
+      text-transform:uppercase;
+      letter-spacing:0.03em;
+    }
+
+    .ig-footer-updated{
+      display:flex;
+      align-items:center;
+      gap:5px;
+    }
+
+    .ig-footer-updated svg{
+      width:11px;
+      height:11px;
+      fill:var(--soft);
+      flex:none;
+    }
+
+    .ig-footer-source{
+      display:flex;
+      align-items:center;
+      gap:6px;
+    }
+
+    .ig-footer-source svg{
+      width:11px;
+      height:11px;
+      fill:var(--soft);
+      flex:none;
+    }
+
+    .ig-footer-source a{
+      color:var(--blue);
+      text-decoration:none;
+      font-weight:700;
+    }
+
+    .ig-footer-source a:hover{
+      text-decoration:underline;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width:480px){
+      body{padding:12px}
+      .panel{max-width:100%; max-width:560px}
+      .ig-header{padding:20px 16px 28px}
+      .ig-avatar{width:56px;height:56px}
+      .ig-name{font-size:17px}
+      .ig-stat-row{gap:16px}
+      .engagement-metrics{gap:8px}
+      .engagement-metric{padding:10px}
+      .engagement-metric-val{font-size:18px}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="panel">
+
+    <!-- ===== INSTAGRAM HEADER ===== -->
+    <header class="ig-header">
+      <div class="ig-profile">
+        <div class="ig-avatar">
+          <img
+            src="https://scontent.cdninstagram.com/v/t51.2885-19/258874952_1115934952480051_2100666748796338283_n.jpg?_nc_cat=1&ig_cache_key=GEgebg8zXW-a7-YDAGsAezlHEScdbkULAAAB0j-ccb7-5"
+            alt="Arijit Singh"
+            width="80"
+            height="80"
+          />
+        </div>
+        <div class="ig-identity">
+          <div class="ig-name-row">
+            <span class="ig-name">Arijit Singh</span>
+            <span class="ig-verified" aria-label="Verified account">
+              <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2z"/></svg>
+            </span>
+          </div>
+          <div class="ig-handle">@arijitsingh</div>
+          <div class="ig-followers">
+            <span class="ig-followers-num">12.47M</span>
+            <span class="ig-followers-label">followers</span>
+          </div>
+          <p class="ig-bio">Arijit Singh is an Indian playback singer, known for his work across Hindi films.</p>
+          <span class="ig-category">Musician/band</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== BODY ===== -->
+    <div class="ig-body">
+
+      <!-- STAT ROW -->
+      <div class="ig-stat-row">
+        <div class="ig-stat">
+          <span class="ig-stat-val">12.47M</span>
+          <span class="ig-stat-lbl">Followers</span>
+        </div>
+        <div class="ig-stat">
+          <span class="ig-stat-val">161</span>
+          <span class="ig-stat-lbl">Posts</span>
+        </div>
+        <div class="ig-stat">
+          <span class="ig-stat-val">3</span>
+          <span class="ig-stat-lbl">Following</span>
+        </div>
+      </div>
+
+      <div class="ig-stat-row">
+        <div class="ig-stat">
+          <span class="ig-stat-val">4,931,256</span>
+          <span class="ig-stat-lbl">Median Plays / Reel</span>
+        </div>
+        <div class="ig-stat">
+          <span class="ig-stat-val">211,621</span>
+          <span class="ig-stat-lbl">Median Likes</span>
+        </div>
+        <div class="ig-stat">
+          <span class="ig-stat-val">3,008</span>
+          <span class="ig-stat-lbl">Median Comments</span>
+        </div>
+      </div>        <!-- ENGAGEMENT CARD -->
+        <div class="ig-section-title">
+          <h3>Engagement Analysis</h3>
+          <a href="#" class="ig-section-link">Methodology</a>
+        </div>
+
+        <div class="engage-section">
+          <div class="engage-cards">
+            <div class="engage-card">
+              <div class="v">4.93<small>M</small></div>
+              <div class="k">Median plays / reel</div>
+            </div>
+            <div class="engage-card">
+              <div class="v">211<small>k</small></div>
+              <div class="k">Median likes</div>
+            </div>
+            <div class="engage-card">
+              <div class="v">3,008</div>
+              <div class="k">Median comments</div>
+            </div>
+            <div class="engage-card highlight">
+              <div class="v">1.72<span class="pct">%</span></div>
+              <div class="k">Engagement rate</div>
+            </div>
+          </div>
+          <p class="engage-footnote">
+            (likes + comments) ÷ followers × 100 · <b>median</b> · last 10 non-pinned reels · <b>3 pinned excluded</b> · <b>9 reels analyzed</b>
+          </p>
+        </div>
+
+      <!-- RECENT POSTS -->
+      <div class="ig-section-title">
+        <h3>Recent Reels</h3>
+        <a href="https://www.instagram.com/arijitsingh/" class="ig-section-link" target="_blank" rel="noopener">View on Instagram</a>
+      </div>
+
+      <div class="recent-posts">
+
+        <!-- POST 1 — PINNED -->
+        <a href="https://www.instagram.com/reel/DegJ4KyJWex/" class="ig-post ig-pinned" target="_blank" rel="noopener">
+          <span class="ig-pinned-chip">Pinned</span>
+          <div class="ig-post-thumb">
+            <img
+              src="https://instagram.fdel21-1.fna.fbcdn.net/v/t51.82787-15/849559724_18467729962187301_548156433920060721_n.jpg?stp=dst-jpg_e15_s640x640_tt6"
+              alt="Arijit Singh offers Shayana Arati to Linga Bhairavi"
+              loading="lazy"
+            />
+            <div class="ig-post-play">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <span class="ig-post-duration">6:43</span>
+          </div>
+          <div class="ig-post-info">
+            <div class="ig-post-caption">Arijit Singh offers Shayana Arati to Linga Bhairavi</div>
+            <div class="ig-post-meta">
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <b>185,639</b>
+              </span>
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <b>1,760</b>
+              </span>
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <b>3.32M</b>
+              </span>
+            </div>
+            <span class="ig-post-link">Watch on Instagram →</span>
+          </div>
+        </a>
+
+        <!-- POST 2 -->
+        <a href="https://www.instagram.com/reel/DebUvwYIGl_/" class="ig-post" target="_blank" rel="noopener">
+          <div class="ig-post-thumb">
+            <img
+              src="https://instagram.fdel21-1.fna.fbcdn.net/v/t51.82787-15/846927499_18339019867278771_9118223168032158650_n.jpg?stp=dst-jpg_e15_s640x640_tt6"
+              alt="#PhirSe from DHURANDHAR THE REVENGE"
+              loading="lazy"
+            />
+            <div class="ig-post-play">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <span class="ig-post-duration">0:48</span>
+          </div>
+          <div class="ig-post-info">
+            <div class="ig-post-caption">#PhirSe from DHURANDHAR THE REVENGE for your GRAMMY® consideration</div>
+            <div class="ig-post-meta">
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <b>475,892</b>
+              </span>
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <b>3,008</b>
+              </span>
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <b>5.82M</b>
+              </span>
+            </div>
+            <span class="ig-post-link">Watch on Instagram →</span>
+          </div>
+        </a>
+
+        <!-- POST 3 -->
+        <a href="https://www.instagram.com/reel/DXLosUPjB8_/" class="ig-post" target="_blank" rel="noopener">
+          <div class="ig-post-thumb">
+            <img
+              src="https://instagram.fdel21-1.fna.fbcdn.net/v/t51.82787-15/789633457_18625328497027819_7541350147024208484_n.jpg?stp=dst-jpg_e15_s640x640_tt6"
+              alt="Laiyaan is all yours to stream now"
+              loading="lazy"
+            />
+            <div class="ig-post-play">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <span class="ig-post-duration">0:30</span>
+          </div>
+          <div class="ig-post-info">
+            <div class="ig-post-caption">Laiyaan is all yours to stream now! ❤️</div>
+            <div class="ig-post-meta">
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <b>196,769</b>
+              </span>
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <b>5,660</b>
+              </span>
+              <span class="ig-post-stat">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <b>4.22M</b>
+              </span>
+            </div>
+            <span class="ig-post-link">Watch on Instagram →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- EXTERNAL LINK -->
+      <a href="https://www.tatwamasifoundation.com" class="ig-ext-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M19 19H5V8h7V5H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-3v7zM5 19v-11h14v11H5z" fill-rule="evenodd"/></svg>
+        tatwamasifoundation.com
+      </a>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="ig-footer">
+      <div class="ig-footer-updated">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+        Data fetched live from Instagram
+      </div>
+      <div class="ig-footer-source">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        <a href="https://www.instagram.com/arijitsingh/" target="_blank" rel="noopener">@arijitsingh</a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

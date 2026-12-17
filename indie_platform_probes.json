@@ -1,0 +1,101 @@
+[
+  {
+    "platform": "beatstars",
+    "query": "site:beatstars.com producer \"indie\" India",
+    "profiles": [
+      {
+        "url": "https://www.beatstars.com/prodbyindi",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.91
+      },
+      {
+        "url": "https://www.beatstars.com/indiaondatrack",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.45
+      },
+      {
+        "url": "https://www.beatstars.com/hrithikbeats",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.67
+      }
+    ]
+  },
+  {
+    "platform": "kofi",
+    "query": "site:ko-fi.com musician independent India",
+    "profiles": [
+      {
+        "url": "https://ko-fi.com/s/8773ddab55",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.57
+      },
+      {
+        "url": "https://ko-fi.com/s/9369a243b4",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.48
+      },
+      {
+        "url": "https://ko-fi.com/dirtdollarsunshine/shop",
+        "emails": [],
+        "socials": [
+          "https://www.instagram.com/dirt.dollar.sunshine",
+          "https://www.pinterest.com/pin/create/button/?url=https%3a%2f%2fko-fi.com%2fdirtdollarsunshine%2fgallery",
+          "https://www.tiktok.com/@dirtdollarsunshine",
+          "https://www.youtube.com/@dirtdollarsunshine"
+        ],
+        "pages": 1,
+        "duration_s": 0.61
+      }
+    ]
+  },
+  {
+    "platform": "telegram",
+    "query": "site:t.me \"indie music\" India submission",
+    "profiles": [
+      {
+        "url": "https://t.me/s/indie_nation_music_channel",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.81
+      }
+    ]
+  },
+  {
+    "platform": "discogs",
+    "query": "site:discogs.com artist \"India\" indie",
+    "profiles": [
+      {
+        "url": "https://www.discogs.com/artist/1740-India",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.24
+      },
+      {
+        "url": "https://www.discogs.com/artist/410260-IndiaArie",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.15
+      },
+      {
+        "url": "https://www.discogs.com/artist/5805984-India-Carney",
+        "emails": [],
+        "socials": [],
+        "pages": 1,
+        "duration_s": 0.22
+      }
+    ]
+  }
+]

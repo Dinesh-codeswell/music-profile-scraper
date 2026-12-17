@@ -1,0 +1,1397 @@
+No valid data found for page info in the HTML page.
+No valid data found for page info in the HTML page.
+No valid data found for page info in the HTML page.
+{
+  "niche": "",
+  "mode": "curated",
+  "location": "India",
+  "queries": [
+    "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+    "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")"
+  ],
+  "candidates": [
+    {
+      "platform": "spotify",
+      "id": "7FvX2e6CgYllzgZ9uempWF",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/7FvX2e6CgYllzgZ9uempWF",
+      "name": "Karun",
+      "snippet": "This playlist features all the essential tracks by Karun and Nanku your must-listen guide before attending the Do Bhai India Tour. For tickets and more, head over to District.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "Karun",
+        "socials": [
+          "https://www.instagram.com/beingkarun/",
+          "https://www.youtube.com/@beingkarun"
+        ],
+        "emails": [
+          {
+            "email": "ayush@acrossartists.com",
+            "role": "personal",
+            "score": 20,
+            "sources": [
+              {
+                "platform": "instagram_bio",
+                "url": "https://www.instagram.com/beingkarun/",
+                "context": "text"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "7FvX2e6CgYllzgZ9uempWF",
+            "name": "Karun"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "ayush@acrossartists.com",
+              "role": "personal",
+              "score": 20,
+              "sources": [
+                {
+                  "platform": "instagram_bio",
+                  "url": "https://www.instagram.com/beingkarun/",
+                  "context": "text"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "7FvX2e6CgYllzgZ9uempWF",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "beingkarun",
+              "status": "ok",
+              "emails_found": 1
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Twitter/X link on Spotify profile"
+            },
+            "youtube": {
+              "handle": "@beingkarun",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 0,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "3iGthn6RykA9JUHnilAIr0",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/3iGthn6RykA9JUHnilAIr0",
+      "name": "Krynoze",
+      "snippet": "Ronak, aka Krynoze, is a 31-year-old Lo-fi producer hailing from Gurugram, India. His passion for music started as a Techno DJ and later became a multi-genre producer.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "Krynoze",
+        "socials": [
+          "https://www.instagram.com/krynoze_music/",
+          "https://www.facebook.com/Krynoze",
+          "https://x.com/ronak08242862",
+          "https://www.youtube.com/@krynoze"
+        ],
+        "emails": [
+          {
+            "email": "ronakojha10@gmail.com",
+            "role": "personal",
+            "score": 25,
+            "sources": [
+              {
+                "platform": "mailto",
+                "url": "https://www.hopp.bio/krynoze",
+                "context": "mailto"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "3iGthn6RykA9JUHnilAIr0",
+            "name": "Krynoze"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "ronakojha10@gmail.com",
+              "role": "personal",
+              "score": 25,
+              "sources": [
+                {
+                  "platform": "mailto",
+                  "url": "https://www.hopp.bio/krynoze",
+                  "context": "mailto"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "3iGthn6RykA9JUHnilAIr0",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "krynoze_music",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "Krynoze",
+              "status": "error",
+              "error": "facebook: page 'Krynoze' not found"
+            },
+            "twitter": {
+              "handle": "ronak08242862",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@krynoze",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 1
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://www.hopp.bio/krynoze",
+              "status": "ok",
+              "emails": 1
+            },
+            {
+              "url": "https://linktr.ee/krynoze",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.ico",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "7COP1HCvVq1cIpZcLQYoNe",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/7COP1HCvVq1cIpZcLQYoNe",
+      "name": "Listen to Bedroom Songs",
+      "snippet": "Listen to Bedroom on Spotify. Artist · 1.7M monthly listeners.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "Bedroom",
+        "socials": [
+          "https://www.instagram.com/noahkittinger_/",
+          "https://x.com/noah_kittinger",
+          "https://www.youtube.com/@bedroomofficial"
+        ],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "7COP1HCvVq1cIpZcLQYoNe",
+            "name": "Bedroom"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "7COP1HCvVq1cIpZcLQYoNe",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "noahkittinger_",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": "noah_kittinger",
+              "status": "error",
+              "error": "twitter: user 'noah_kittinger' not found"
+            },
+            "youtube": {
+              "handle": "@bedroomofficial",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 2,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "http://noahkittinger.co",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://www.noahkittinger.co/contact/",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "0wcen0V8FgQu6xYupnZMbB",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/0wcen0V8FgQu6xYupnZMbB",
+      "name": "Listen to softy Songs",
+      "snippet": "Discover and enjoy music from your favorite artist on Spotify's web player.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "softy",
+        "socials": [
+          "https://www.instagram.com/softy_hs/",
+          "https://x.com/softy_hs",
+          "https://www.youtube.com/@softy_hs"
+        ],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "0wcen0V8FgQu6xYupnZMbB",
+            "name": "softy"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "0wcen0V8FgQu6xYupnZMbB",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "softy_hs",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": "softy_hs",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@softy_hs",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://lnk.to/Gradients",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://services.linkfire.com",
+              "status": "http 404",
+              "emails": 0
+            },
+            {
+              "url": "https://static.assetlab.io/redirector-prod/4.6.46/",
+              "status": "http 403",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "6QXtidyXX0uGggafrYdktx",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/6QXtidyXX0uGggafrYdktx",
+      "name": "Listen to Alessi Rose Songs",
+      "snippet": "sad hour heartbreak feels good in a place like sad hour, with Sienna Spiro New Music Friday India",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "Alessi Rose",
+        "socials": [
+          "https://www.instagram.com/alessirose/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/alessir0se",
+          "https://www.youtube.com/@alessirose"
+        ],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "6QXtidyXX0uGggafrYdktx",
+            "name": "Alessi Rose"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "6QXtidyXX0uGggafrYdktx",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "alessirose",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "profile.php",
+              "status": "error",
+              "error": "facebook: page 'profile.php' not found"
+            },
+            "twitter": {
+              "handle": "alessir0se",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@alessirose",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://alessirose.lnk.to/fun",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://shop.alessirosemusic.com/pages/tour",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://open.substack.com/pub/alessirosebabyangel/p/i-have-a-song-out-on-tuesday?r=1vm20f&utm_medium=ios",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "1eDIWVJt7ZWKsrXw5WVNsN",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/1eDIWVJt7ZWKsrXw5WVNsN",
+      "name": "Listen to Lofi Girl Songs",
+      "snippet": "Listen to Lofi Girl on Spotify. Artist · 1.4M monthly listeners.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "Lofi Girl",
+        "socials": [
+          "https://www.instagram.com/lofigirl/",
+          "https://www.facebook.com/lofigirl",
+          "https://x.com/lofigirl",
+          "https://www.youtube.com/@LofiGirl"
+        ],
+        "emails": [
+          {
+            "email": "contact@chilledcow.com",
+            "role": "general",
+            "score": 45,
+            "sources": [
+              {
+                "platform": "facebook_page_email",
+                "url": "https://www.facebook.com/lofigirl",
+                "context": "page_email"
+              }
+            ],
+            "rank": 1
+          },
+          {
+            "email": "contact@lofigirl.com",
+            "role": "general",
+            "score": 26,
+            "sources": [
+              {
+                "platform": "website",
+                "url": "https://link.lofigirl.com/m/linkinbio",
+                "context": "html"
+              }
+            ],
+            "rank": 2
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "1eDIWVJt7ZWKsrXw5WVNsN",
+            "name": "Lofi Girl"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "contact@chilledcow.com",
+              "role": "general",
+              "score": 45,
+              "sources": [
+                {
+                  "platform": "facebook_page_email",
+                  "url": "https://www.facebook.com/lofigirl",
+                  "context": "page_email"
+                }
+              ],
+              "rank": 1
+            },
+            {
+              "email": "contact@lofigirl.com",
+              "role": "general",
+              "score": 26,
+              "sources": [
+                {
+                  "platform": "website",
+                  "url": "https://link.lofigirl.com/m/linkinbio",
+                  "context": "html"
+                }
+              ],
+              "rank": 2
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "1eDIWVJt7ZWKsrXw5WVNsN",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "lofigirl",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "lofigirl",
+              "status": "ok",
+              "emails_found": 1
+            },
+            "twitter": {
+              "handle": "lofigirl",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@LofiGirl",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 1,
+              "emails_found": 1
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://link.lofigirl.com/m/linkinbio",
+              "status": "ok",
+              "emails": 1
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "24gClotFFIb7genYn5C3OU",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/24gClotFFIb7genYn5C3OU",
+      "name": "Listen to Amistat Songs",
+      "snippet": "Discover the Best and Latest indie folk, acoustic and singer-songwriter songs! // YouTube // Our Albums // For song submissions go here :) Enjoy",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie folk\" OR \"bedroom pop\" OR \"lo-fi\")",
+      "enrichment": {
+        "name": "Amistat",
+        "socials": [
+          "https://www.instagram.com/amistatmusic/",
+          "https://www.facebook.com/amistatmusic",
+          "https://x.com/amistatmusic",
+          "https://www.youtube.com/@amistatmusic"
+        ],
+        "emails": [
+          {
+            "email": "info@amistatmusic.com",
+            "role": "general",
+            "score": 45,
+            "sources": [
+              {
+                "platform": "facebook_page_email",
+                "url": "https://www.facebook.com/amistatmusic",
+                "context": "page_email"
+              },
+              {
+                "platform": "mailto",
+                "url": "https://linktr.ee/amistat",
+                "context": "mailto"
+              },
+              {
+                "platform": "mailto",
+                "url": "https://www.amistatmusic.com/",
+                "context": "mailto"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "24gClotFFIb7genYn5C3OU",
+            "name": "Amistat"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "info@amistatmusic.com",
+              "role": "general",
+              "score": 45,
+              "sources": [
+                {
+                  "platform": "facebook_page_email",
+                  "url": "https://www.facebook.com/amistatmusic",
+                  "context": "page_email"
+                },
+                {
+                  "platform": "mailto",
+                  "url": "https://linktr.ee/amistat",
+                  "context": "mailto"
+                },
+                {
+                  "platform": "mailto",
+                  "url": "https://www.amistatmusic.com/",
+                  "context": "mailto"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "24gClotFFIb7genYn5C3OU",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "amistatmusic",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "amistatmusic",
+              "status": "ok",
+              "emails_found": 1
+            },
+            "twitter": {
+              "handle": "amistatmusic",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@amistatmusic",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 2
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://linktr.ee/amistat",
+              "status": "ok",
+              "emails": 1
+            },
+            {
+              "url": "http://www.amistatmusic.com",
+              "status": "ok",
+              "emails": 1
+            },
+            {
+              "url": "https://amistat.ffm.to/everythinginbetween",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "6abfAcMcC3hYJcaxzLeiCW",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/6abfAcMcC3hYJcaxzLeiCW",
+      "name": "Listen to All India Radio Songs",
+      "snippet": "Cosmic sonic architects All India Radio have created shimmering aural edifices - a fusion of psychedelia, prog rock, ambience, and pure dreamy pop creates something greater than the sum of its parts: a monument to the creativity and vision of songwriter Martin Kennedy in the control room of the band",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "All India Radio",
+        "socials": [
+          "https://www.instagram.com/allindiaradioband/",
+          "https://www.facebook.com/allindiaradiomusic",
+          "https://x.com/allindiaradio",
+          "https://www.youtube.com/@NEWSONAIROFFICIAL"
+        ],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "6abfAcMcC3hYJcaxzLeiCW",
+            "name": "All India Radio"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "6abfAcMcC3hYJcaxzLeiCW",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "allindiaradioband",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "allindiaradiomusic",
+              "status": "error",
+              "error": "facebook: page 'allindiaradiomusic' not found"
+            },
+            "twitter": {
+              "handle": "allindiaradio",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@NEWSONAIROFFICIAL",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://linktr.ee/allindiaradioband",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://newsonair.gov.in/",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://whatsapp.com/channel/0029Va8tVXhGJP8FfNiRyb1E",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "5LAR3fyRELNNXHIfnptaXF",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/5LAR3fyRELNNXHIfnptaXF",
+      "name": "Hruday",
+      "snippet": "Your daily update of the most played tracks right now - India. This is Hruday. The essential tracks, all in one playlist.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "Hruday",
+        "socials": [
+          "https://www.youtube.com/@HrudaySatam"
+        ],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "5LAR3fyRELNNXHIfnptaXF",
+            "name": "Hruday"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "5LAR3fyRELNNXHIfnptaXF",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Instagram link on Spotify profile"
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Twitter/X link on Spotify profile"
+            },
+            "youtube": {
+              "handle": "@HrudaySatam",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 0,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [],
+          "notes": [
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "29S4JzoFUP1MCyMgKd83zM",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/29S4JzoFUP1MCyMgKd83zM",
+      "name": "Listen to Saaheal Songs",
+      "snippet": "Indian Indie artists making waves! Cover: Dream Note | indie songs, indie hindi punjabi songs, slow indie, indie night songs, indie india, udi udi, rashmeet kaur, garvit-priyansh, paresh pahuja, rashmeet kaur, aneesh, OutStation.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "Saaheal",
+        "socials": [
+          "https://www.instagram.com/saahealofficial/",
+          "https://www.youtube.com/@UC8-zY18kXMaM7ibMv_cdBTw"
+        ],
+        "emails": [
+          {
+            "email": "asxvmprobertest@gmail.com",
+            "role": "personal",
+            "score": 16,
+            "sources": [
+              {
+                "platform": "website",
+                "url": "https://support.google.com/youtube/answer/7636475?visit_id=639305049482565987-2631325712&p=sub_to_oac&rd=1",
+                "context": "html"
+              }
+            ],
+            "rank": 1
+          },
+          {
+            "email": "smart.journey.prober@gmail.com",
+            "role": "personal",
+            "score": 16,
+            "sources": [
+              {
+                "platform": "website",
+                "url": "https://support.google.com/youtube/answer/7636475?visit_id=639305049482565987-2631325712&p=sub_to_oac&rd=1",
+                "context": "html"
+              }
+            ],
+            "rank": 2
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "29S4JzoFUP1MCyMgKd83zM",
+            "name": "Saaheal"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "asxvmprobertest@gmail.com",
+              "role": "personal",
+              "score": 16,
+              "sources": [
+                {
+                  "platform": "website",
+                  "url": "https://support.google.com/youtube/answer/7636475?visit_id=639305049482565987-2631325712&p=sub_to_oac&rd=1",
+                  "context": "html"
+                }
+              ],
+              "rank": 1
+            },
+            {
+              "email": "smart.journey.prober@gmail.com",
+              "role": "personal",
+              "score": 16,
+              "sources": [
+                {
+                  "platform": "website",
+                  "url": "https://support.google.com/youtube/answer/7636475?visit_id=639305049482565987-2631325712&p=sub_to_oac&rd=1",
+                  "context": "html"
+                }
+              ],
+              "rank": 2
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "29S4JzoFUP1MCyMgKd83zM",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "saahealofficial",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Twitter/X link on Spotify profile"
+            },
+            "youtube": {
+              "handle": "UC8-zY18kXMaM7ibMv_cdBTw",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 1,
+              "emails_found": 2
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://support.google.com/youtube?p=sub_to_oac",
+              "status": "ok",
+              "emails": 2
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "7st82DZof2QDfmIZPTgr7r",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/7st82DZof2QDfmIZPTgr7r",
+      "name": "Saahel",
+      "snippet": "Following the success of Tera Pata, he was featured on Spotify's Times Square billboard as part of the RADAR India program. Today, his music resonates strongly with listeners across India, with Mumbai, Delhi, and Bengaluru emerging as his top streaming cities.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "Saahel",
+        "socials": [
+          "https://www.instagram.com/saahellmusic/",
+          "https://www.youtube.com/@Saahell"
+        ],
+        "emails": [
+          {
+            "email": "saahel@representmgmt.in",
+            "role": "personal",
+            "score": 20,
+            "sources": [
+              {
+                "platform": "youtube_description",
+                "url": "saahel@representmgmt.in",
+                "context": "link"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "7st82DZof2QDfmIZPTgr7r",
+            "name": "Saahel"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "saahel@representmgmt.in",
+              "role": "personal",
+              "score": 20,
+              "sources": [
+                {
+                  "platform": "youtube_description",
+                  "url": "saahel@representmgmt.in",
+                  "context": "link"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "7st82DZof2QDfmIZPTgr7r",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "saahellmusic",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Twitter/X link on Spotify profile"
+            },
+            "youtube": {
+              "handle": "@Saahell",
+              "status": "ok",
+              "emails_found": 1,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://get.thumpn.com/3WkpPk8",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://umgi.lnk.to/halkihalki",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "http://umgindia.lnk.to/BMPacoustic",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "6apoblmJQDRAiesOMJCq2e",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/6apoblmJQDRAiesOMJCq2e",
+      "name": "Naked",
+      "snippet": "1990's Alternative, Rock, Grunge, Metal, Goth, Hardcore, Post-Grunge, Post-Hardcore, Nu-Metal, Punk, Indie Pop Rock, Ska, Power Pop. Curated by @kilwar",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "Naked",
+        "socials": [],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "6apoblmJQDRAiesOMJCq2e",
+            "name": "Naked"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "6apoblmJQDRAiesOMJCq2e",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Instagram link on Spotify profile"
+            },
+            "facebook": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Facebook link on Spotify profile"
+            },
+            "twitter": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no Twitter/X link on Spotify profile"
+            },
+            "youtube": {
+              "handle": null,
+              "status": "not_found"
+            },
+            "website": {
+              "handle": null,
+              "status": "skipped",
+              "note": "no website or link-in-bio seeds found"
+            }
+          },
+          "web_crawl": [],
+          "notes": []
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "0tC995Rfn9k2l7nqgCZsV7",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7",
+      "name": "Listen to Prateek Kuhad Songs",
+      "snippet": "Lauded by Rolling Stone India as “one of the country’s leading singer-songwriters,” Kuhad’s cinematic songwriting reminds us that great music can often make intimacy feel expansive.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "Prateek Kuhad",
+        "socials": [
+          "https://www.instagram.com/prateekkuhad/",
+          "https://www.facebook.com/prateekkuhadmusic",
+          "https://x.com/prateekkuhad",
+          "https://www.youtube.com/@prateekkuhadmusic"
+        ],
+        "emails": [
+          {
+            "email": "prateekkuhadteam@gmail.com",
+            "role": "personal",
+            "score": 35,
+            "sources": [
+              {
+                "platform": "facebook_page_email",
+                "url": "https://www.facebook.com/prateekkuhadmusic",
+                "context": "page_email"
+              }
+            ],
+            "rank": 1
+          }
+        ],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "0tC995Rfn9k2l7nqgCZsV7",
+            "name": "Prateek Kuhad"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [
+            {
+              "email": "prateekkuhadteam@gmail.com",
+              "role": "personal",
+              "score": 35,
+              "sources": [
+                {
+                  "platform": "facebook_page_email",
+                  "url": "https://www.facebook.com/prateekkuhadmusic",
+                  "context": "page_email"
+                }
+              ],
+              "rank": 1
+            }
+          ],
+          "sources_checked": {
+            "spotify": {
+              "handle": "0tC995Rfn9k2l7nqgCZsV7",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "prateekkuhad",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "prateekkuhadmusic",
+              "status": "ok",
+              "emails_found": 1
+            },
+            "twitter": {
+              "handle": "prateekkuhad",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@prateekkuhadmusic",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://prateek-kuhad.lnk.to/fullmoonchamber",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://www.prateekkuhad.com",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://store.warnermusic.com/collections/prateek-kuhad",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    },
+    {
+      "platform": "spotify",
+      "id": "4gdMJYnopf2nEUcanAwstx",
+      "handle": null,
+      "url": "https://open.spotify.com/artist/4gdMJYnopf2nEUcanAwstx",
+      "name": "Anuv Jain",
+      "snippet": "Home to the best of South Asian Indie scene. Cover: Aksomaniac Tracks crediting NATURE support its conservation.",
+      "matched_query": "site:open.spotify.com/artist \"India\" (\"indie\" OR \"singer-songwriter\")",
+      "enrichment": {
+        "name": "Anuv Jain",
+        "socials": [
+          "https://www.instagram.com/anuvjain/",
+          "https://www.facebook.com/AnuvJain95",
+          "https://x.com/AnuvJain",
+          "https://www.youtube.com/@anuvjain"
+        ],
+        "emails": [],
+        "location": null,
+        "emails_result": {
+          "anchor": {
+            "provider": "spotify",
+            "id": "4gdMJYnopf2nEUcanAwstx",
+            "name": "Anuv Jain"
+          },
+          "derived_from": "spotify_external_links",
+          "emails": [],
+          "sources_checked": {
+            "spotify": {
+              "handle": "4gdMJYnopf2nEUcanAwstx",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "instagram": {
+              "handle": "anuvjain",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "facebook": {
+              "handle": "AnuvJain95",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "twitter": {
+              "handle": "AnuvJain",
+              "status": "ok",
+              "emails_found": 0
+            },
+            "youtube": {
+              "handle": "@anuvjain",
+              "status": "ok",
+              "emails_found": 0,
+              "needs_confirmation": true,
+              "has_business_email_button": false
+            },
+            "website": {
+              "handle": null,
+              "status": "ok",
+              "pages_crawled": 3,
+              "emails_found": 0
+            }
+          },
+          "web_crawl": [
+            {
+              "url": "https://linktr.ee/anuvjainshows",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://umgindia.lnk.to/Afsos",
+              "status": "ok",
+              "emails": 0
+            },
+            {
+              "url": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.ico",
+              "status": "ok",
+              "emails": 0
+            }
+          ],
+          "notes": [
+            "Instagram 'Email' contact button requires login — only bio/bio-links scanned.",
+            "YouTube channel matched by name search — confirm it is the artist's channel."
+          ]
+        }
+      }
+    }
+  ],
+  "counts": {
+    "spotify": 14
+  },
+  "errors": [],
+  "notes": [
+    "Candidates are search leads, not confirmed artists — verify before outreach."
+  ],
+  "history": {
+    "path": "C:\\songdew-import-studio\\data\\scrape_history.json",
+    "skipped": 0,
+    "recorded": 14,
+    "total": 14
+  },
+  "excel": {
+    "filepath": "batch50.xlsx",
+    "artist_rows": 14,
+    "email_rows": 9,
+    "sheets": [
+      "Artists",
+      "Emails"
+    ]
+  }
+}
