@@ -14,7 +14,7 @@ here if you need to.
 """
 import os
 
-PORT = int(os.environ.get("PORT", "8000"))
+PORT = int(os.environ.get("PORT") or "8000")  # Vercel sets PORT="" in functions
 
 # Retry policy for transport errors and blocks (every request).
 MAX_RETRIES = 3
