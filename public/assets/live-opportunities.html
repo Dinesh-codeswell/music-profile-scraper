@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Opportunity Studio — real-time provider scraping + live Excel</title>
+  <meta name="description" content="Watch the opportunity-provider scraper work in real time: every source ingest, profile resolution, page fetch and extracted contact streams live into the browser viewport and into a 3-sheet Excel workbook you can download mid-run." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/live.css" />
+</head>
+<body class="live-body">
+  <!-- System messaging band -->
+  <div class="sys-band">
+    <span class="band-icon" aria-hidden="true">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+    </span>
+    <span><b>Live Opportunity Studio</b></span>
+    <span class="band-sub">Provider contacts · real-time preview &amp; live Excel</span>
+    <span class="band-arrow" aria-hidden="true">→</span>
+    <a href="/live" class="band-link">Artist Live Scrape</a>
+    <a href="/" class="band-link live-band-secondary">Scraper Studio</a>
+  </div>
+
+  <div class="app-shell">
+    <!-- sidebar nav rail (same shared components as the studio homepage) -->
+    <aside class="rail">
+      <a class="rail-item" href="/" title="Home" aria-label="Home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+      </a>
+      <a class="rail-item" href="/#query" title="Import" aria-label="Import">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+      </a>
+      <a class="rail-item" href="/live" title="Artist Live Scrape Studio" aria-label="Artist Live Scrape Studio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M6 8l3 2.5L6 13"/><path d="M12 13h4"/></svg>
+      </a>
+      <a class="rail-item active" href="/live-opportunities" title="Live Opportunity Studio" aria-label="Live Opportunity Studio" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+      </a>
+      <a class="rail-item" href="/filter" title="CSV Filter" aria-label="CSV Filter">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 3H2l8 9.46V19l4 2v-8.54z"/></svg>
+      </a>
+      <a class="rail-item" href="/docs" title="API docs" aria-label="API docs" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h2"/></svg>
+      </a>
+      <div class="rail-spacer"></div>
+      <a class="rail-avatar" href="/live-opportunities" title="QA Tester" aria-label="QA Tester">QA</a>
+    </aside>
+
+    <main class="live-main">
+      <!-- ============================================================ HERO -->
+      <header class="live-hero">
+        <div class="live-hero-row">
+          <div class="live-hero-copy">
+            <h1 class="live-title">Live Opportunity Studio<span class="dot"></span></h1>
+            <p class="live-sub">
+              Discover playlist curators, radio plugs, publications and community promoters — then
+              resolve their public contact emails. Every source ingest, profile resolution and page
+              fetch streams live into the preview, the action log and a 3-sheet Excel workbook you
+              can download at any point, even mid-run.
+            </p>
+          </div>
+
+          <div class="live-hero-actions">
+            <div class="live-session-picker">
+              <label for="session-select">Session</label>
+              <select id="session-select" aria-label="Resume a previous opportunity session">
+                <option value="">— new run —</option>
+              </select>
+            </div>
+            <span class="live-status-badge" id="live-status-badge" data-status="idle">IDLE</span>
+            <button class="live-btn live-btn-primary" id="btn-download" disabled title="Download the current workbook">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+              Download .xlsx
+            </button>
+          </div>
+        </div>
+
+        <div class="live-stats">
+          <div class="live-stat-chip"><b>SSE</b> live event stream</div>
+          <div class="live-stat-chip"><b>3-sheet</b> Excel mirror</div>
+          <div class="live-stat-chip"><b>0</b> API keys</div>
+          <div class="live-stat-chip"><b>1</b> global run at a time</div>
+        </div>
+      </header>
+
+      <!-- ============================================================ RUN CONFIG -->
+      <section class="section-band">
+        <h2 class="section-head">Run configuration
+          <span class="spacer"></span>
+          <button class="live-link-btn" id="btn-toggle-advanced" aria-expanded="false">Advanced settings</button>
+        </h2>
+
+        <div class="card live-card live-config" id="config-card">
+          <div class="cfg-categories">
+            <span class="cfg-categories-label">Sources</span>
+            <div class="cfg-chips" id="cfg-sources" role="group" aria-label="Opportunity sources"></div>
+            <span class="cfg-hint">Songdew lists opportunities with a direct contact email. Directories and community sources give a provider name that is resolved through the free email waterfall.</span>
+          </div>
+
+          <div class="cfg-categories">
+            <span class="cfg-categories-label">Niche categories</span>
+            <div class="cfg-chips" id="cfg-categories" role="group" aria-label="Songdew niche categories"></div>
+            <span class="cfg-hint">Songdew is iterated one niche category per step. Leave all unticked to run every category.</span>
+          </div>
+
+          <div class="cfg-grid">
+            <label class="cfg-field">
+              <span>Keyword <em>optional filter</em></span>
+              <input id="cfg-keyword" type="text" placeholder="indie, hindi, electronic" autocomplete="off" />
+            </label>
+            <label class="cfg-field">
+              <span>Opportunities / source</span>
+              <input id="cfg-max-opportunities" type="number" min="1" max="200" value="50" />
+            </label>
+            <label class="cfg-field">
+              <span>Resolve budget</span>
+              <input id="cfg-max-resolve" type="number" min="0" max="50" value="10" />
+            </label>
+            <label class="cfg-field">
+              <span>Pages / provider</span>
+              <input id="cfg-web-pages" type="number" min="0" max="20" value="4" />
+            </label>
+          </div>
+
+          <div class="cfg-advanced" id="cfg-advanced" hidden>
+            <div class="cfg-grid">
+              <label class="cfg-field">
+                <span>Songdew category id</span>
+                <input id="cfg-songdew-category" type="text" value="2" maxlength="6" />
+              </label>
+              <label class="cfg-field">
+                <span>Results / community query</span>
+                <input id="cfg-per-query" type="number" min="1" max="50" value="10" />
+              </label>
+              <label class="cfg-field">
+                <span>Directory URLs <em>comma / newline separated</em></span>
+                <input id="cfg-directory-urls" type="text" placeholder="https://blog.example/curators" autocomplete="off" />
+              </label>
+              <label class="cfg-field">
+                <span>Community niches</span>
+                <input id="cfg-community-niches" type="text" placeholder="indie pop, desi hip hop" autocomplete="off" />
+              </label>
+              <label class="cfg-field">
+                <span>Community platforms</span>
+                <input id="cfg-community-platforms" type="text" placeholder="reddit, telegram" autocomplete="off" />
+              </label>
+            </div>
+            <div class="cfg-toggles">
+              <label class="live-check"><input id="cfg-verify-mx" type="checkbox" /> Verify email MX records <em>(slower, network DNS)</em></label>
+              <label class="live-check"><input id="cfg-skip-scraped" type="checkbox" checked /> Skip providers already in history</label>
+              <label class="live-check"><input id="cfg-reset" type="checkbox" /> Reset opportunity history before this run</label>
+            </div>
+          </div>
+
+          <div class="cfg-actions">
+            <button class="live-btn live-btn-violet" id="btn-start">
+              <span class="live-btn-dot" aria-hidden="true"></span>
+              Start opportunity scrape
+            </button>
+            <button class="live-btn" id="btn-stop" disabled>Stop</button>
+            <button class="live-btn" id="btn-clear" disabled>Clear view</button>
+            <span class="cfg-hint" id="cfg-hint">No keys required · one global run at a time across both modules</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ PROGRESS -->
+      <section class="section-band">
+        <h2 class="section-head">Live run
+          <span class="spacer"></span>
+          <span class="live-stage-label" id="progress-stage">Idle</span>
+        </h2>
+
+        <div class="card live-card live-progress" id="progress-card">
+          <div class="prog-top">
+            <div class="prog-stats">
+              <span><em>Step</em> <b id="progress-category">—</b></span>
+              <span><em>Elapsed</em> <b id="progress-elapsed">00:00</b></span>
+              <span><em>Progress</em> <b id="progress-percent">0%</b></span>
+            </div>
+          </div>
+          <div class="prog-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <div class="prog-fill" id="progress-bar-fill"></div>
+          </div>
+          <p class="prog-message" id="progress-message">Waiting for a run — configure the scrape above and press <b>Start opportunity scrape</b>.</p>
+
+          <div class="live-counters">
+            <div class="counter"><span>Providers</span><b id="count-providers">0</b></div>
+            <div class="counter"><span>Opportunities</span><b id="count-opportunities">0</b></div>
+            <div class="counter"><span>Emails</span><b id="count-emails">0</b></div>
+            <div class="counter"><span>Pages</span><b id="count-pages">0</b></div>
+            <div class="counter"><span>Queries</span><b id="count-queries">0</b></div>
+          </div>
+
+          <div class="run-banner" id="run-banner" hidden></div>
+        </div>
+
+        <!-- Browser viewport + action log -->
+        <div class="live-main-grid">
+          <div class="card live-card viewport-card">
+            <div class="viewport-chrome">
+              <div class="viewport-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="omnibox">
+                <span class="omnibox-lock" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </span>
+                <input id="omnibox" type="text" value="about:blank" readonly aria-label="Current page URL" />
+                <span class="omnibox-live" id="omnibox-live" hidden><i></i>LIVE</span>
+              </div>
+              <div class="viewport-meta">
+                <span class="vp-pill" id="preview-platform">—</span>
+                <span class="vp-pill vp-status" id="preview-status" data-state="idle">idle</span>
+              </div>
+            </div>
+
+            <div class="viewport" id="viewport" data-state="idle">
+              <div class="viewport-empty" id="viewport-empty">
+                <div class="ve-icon" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20"/><path d="M12 2a15 15 0 0 0 0 20"/></svg>
+                </div>
+                <h3>Browser preview</h3>
+                <p>The scraper is not fetching yet. Start a run and every provider page it opens appears here with its title, description, preview image and fetch metrics.</p>
+              </div>
+              <div class="viewport-page" id="viewport-page" hidden>
+                <div class="vp-hero" id="vp-hero" hidden>
+                  <img id="vp-image" alt="" loading="lazy" referrerpolicy="no-referrer" />
+                  <div class="vp-hero-fade"></div>
+                </div>
+                <div class="vp-body">
+                  <div class="vp-site-row">
+                    <img class="vp-favicon" id="vp-favicon" alt="" hidden />
+                    <span class="vp-site" id="vp-site">—</span>
+                    <span class="vp-url" id="vp-url">—</span>
+                  </div>
+                  <h3 class="vp-title" id="vp-title">—</h3>
+                  <p class="vp-desc" id="vp-desc"></p>
+                  <div class="vp-emails" id="vp-emails" hidden></div>
+                </div>
+              </div>
+              <div class="viewport-loading" id="viewport-loading" hidden>
+                <div class="vp-loader"></div>
+                <p>Navigating…</p>
+                <span id="viewport-loading-url">—</span>
+              </div>
+            </div>
+
+            <div class="view-hud" id="viewport-hud">
+              <span><em>HTTP</em> <b id="hud-code">—</b></span>
+              <span><em>Type</em> <b id="hud-type">—</b></span>
+              <span><em>Bytes</em> <b id="hud-bytes">—</b></span>
+              <span><em>Fetch</em> <b id="hud-time">—</b></span>
+              <span><em>Emails</em> <b id="hud-emails">—</b></span>
+            </div>
+
+            <div class="page-strip-wrap">
+              <div class="page-strip-head">
+                <span>Recent pages</span>
+                <span class="page-strip-count" id="page-strip-count">0</span>
+              </div>
+              <div class="page-strip" id="page-strip">
+                <div class="strip-empty">Fetched pages will collect here.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card live-card console-card">
+            <div class="console-head">
+              <span class="console-title">
+                <i class="console-dot" aria-hidden="true"></i>
+                Action log
+              </span>
+              <span class="console-meta" id="console-meta">0 events</span>
+            </div>
+            <div class="console-body" id="action-log" aria-live="polite">
+              <div class="log-line log-idle">Waiting for events…</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ LIVE EXCEL -->
+      <section class="section-band">
+        <h2 class="section-head">Live Excel
+          <span class="spacer"></span>
+          <span class="live-stage-label" id="grid-sub">mirrors the workbook on disk</span>
+        </h2>
+
+        <div class="card live-card grid-card">
+          <div class="grid-head">
+            <div class="grid-tabs" role="tablist">
+              <button class="grid-tab active" data-tab="providers" role="tab" aria-selected="true">Providers <b id="tab-count-providers">0</b></button>
+              <button class="grid-tab" data-tab="opportunities" role="tab" aria-selected="false">Opportunities <b id="tab-count-opportunities">0</b></button>
+              <button class="grid-tab" data-tab="emails" role="tab" aria-selected="false">Emails <b id="tab-count-emails">0</b></button>
+            </div>
+            <div class="grid-tools">
+              <label class="grid-search">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+                <input id="grid-search" type="search" placeholder="Filter rows…" autocomplete="off" />
+              </label>
+              <label class="live-check live-check-inline">
+                <input id="grid-follow" type="checkbox" checked /> Follow latest
+              </label>
+            </div>
+          </div>
+
+          <div class="grid-table-wrap" id="grid-wrap">
+            <table class="grid-table" id="grid-table">
+              <thead id="grid-thead"></thead>
+              <tbody id="grid-tbody"></tbody>
+            </table>
+            <div class="grid-empty" id="grid-empty">
+              <p>No rows yet. Resolved providers appear here the moment their emails are extracted.</p>
+            </div>
+          </div>
+          <div class="grid-foot">
+            <span id="grid-count">0 rows</span>
+            <span class="grid-foot-note">Download rebuilds the real workbook (<code>Opportunities</code> + <code>Providers</code> + <code>Emails</code> sheets) from the live session.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ FOOTER -->
+      <footer class="foot live-foot">
+        <div class="foot-brand">
+          <h3>Live Opportunity Studio<span class="dot"></span></h3>
+          <p>Opportunity-provider telemetry streamed over SSE — in-memory session state mirrored into an openpyxl workbook. Read-only public data, no API keys.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Modules</h4>
+          <a href="/">Artist Scraper Studio</a>
+          <a href="/live">Artist Live Scrape</a>
+          <a href="/live-opportunities">Live Opportunity Studio</a>
+          <a href="/filter">CSV Filter Studio</a>
+        </div>
+        <div class="foot-col">
+          <h4>This run</h4>
+          <a href="#config-card">Run configuration</a>
+          <a href="#grid-wrap">Live workbook</a>
+          <a href="#action-log">Action log</a>
+        </div>
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="#progress-bar">Progress telemetry</a>
+          <a href="#page-strip">Fetched pages</a>
+          <a href="#viewport">Browser preview</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="live-toast" id="toast" hidden></div>
+
+  <script src="/assets/live-opps.js"></script>
+</body>
+</html>

@@ -195,6 +195,25 @@ a {
   font-weight: var(--font-weight-black);
 }
 
+.sys-band .band-link {
+  margin-left: auto;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 11px;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 5px 12px;
+  transition: background 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.sys-band .band-link:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-paper-white);
+}
+
 /* ============================================================ App Shell & Navigation Rail */
 .app-shell {
   display: flex;
@@ -634,6 +653,11 @@ main {
 .pill-icon.spotify { background: #1db954; }
 .pill-icon.apple { background: #fa243c; }
 .pill-icon.fused { background: var(--color-spotlight-magenta); }
+.pill-icon.instagram { background: #e1306c; }
+.pill-icon.facebook { background: #1877f2; }
+.pill-icon.youtube { background: #ff0000; }
+.pill-icon.twitter { background: #0f172a; }
+.pill-icon.soundcloud { background: #ff5500; }
 .pill-icon svg { width: 12px; height: 12px; fill: #ffffff; }
 
 .engine-note {
@@ -1182,6 +1206,244 @@ main {
 }
 
 /* Pre-fill Table */
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.post-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow .15s;
+}
+.post-card:hover {
+  box-shadow: 0 4px 14px rgba(0,0,0,.08);
+}
+.post-thumb-link {
+  display: block;
+}
+.post-thumb {
+  width: 100%;
+  aspect-ratio: 9/16;
+  object-fit: cover;
+  display: block;
+  background: #f1f5f9;
+}
+.post-info {
+  padding: 8px 10px 10px;
+}
+.post-dur {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.post-link {
+  font-size: 12px;
+  color: #64748b;
+  text-decoration: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.post-link:hover {
+  color: #1e293b;
+}
+.post-cap {
+  font-size: 12px;
+  color: #334155;
+  margin: 4px 0 6px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.post-stats {
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  color: #64748b;
+}
+.post-stats span {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+/* Inline reel video card (Instagram only) */
+.post-video-shell {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: #0f172a;
+  overflow: hidden;
+  cursor: pointer;
+}
+.post-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.post-play-btn {
+  position: absolute;
+  inset: 0;
+  width: 54px;
+  height: 54px;
+  margin: auto;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255,255,255,.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .15s, transform .15s;
+  box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
+.post-play-btn::before {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 9px 0 9px 15px;
+  border-color: transparent transparent transparent #0f172a;
+  margin-left: 3px;
+}
+.post-play-btn.playing::before {
+  border-width: 9px 0 9px 0;
+  border-color: transparent transparent transparent transparent;
+  margin-left: 0;
+}
+.post-play-btn.playing {
+  background: #fff;
+}
+.post-play-btn:hover {
+  transform: scale(1.06);
+  background: #fff;
+}
+.post-play-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15,23,42,.35);
+}
+.post-fallback-link {
+  color: #fff;
+  background: rgba(0,0,0,.55);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: .02em;
+}
+.post-fallback-link:hover {
+  background: rgba(0,0,0,.75);
+}
+.post-code {
+  font-size: 11px;
+  color: #94a3b8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.v-positive {
+  color: #16a34a;
+}
+.v-negative {
+  color: #dc2626;
+}
+
+/* Spotify-anchored artist socials panel */
+.socials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--spacing-16);
+}
+
+.social-card {
+  background: var(--color-paper-white);
+  border: 2px solid var(--color-ink-black);
+  border-left-width: 6px;
+  border-radius: 0px;
+  padding: var(--spacing-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.social-card-unsupported {
+  border-left-color: var(--color-ash-gray) !important;
+  background: var(--color-blush-cardstock);
+}
+
+.social-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-8);
+  flex-wrap: wrap;
+}
+
+.social-card-title {
+  font-weight: var(--font-weight-black);
+  text-transform: uppercase;
+  font-size: var(--text-body-sm);
+  letter-spacing: -0.01em;
+}
+
+.social-handle {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--text-body);
+  color: var(--color-ink-black);
+  word-break: break-all;
+}
+
+a.social-handle:hover {
+  color: var(--color-spotlight-magenta);
+  text-decoration: underline;
+}
+
+.social-name {
+  font-size: var(--text-body-sm);
+  color: var(--color-steel-gray);
+  font-weight: var(--font-weight-bold);
+}
+
+.social-followers {
+  font-size: var(--text-body-sm);
+  color: var(--color-steel-gray);
+}
+
+.social-followers b {
+  color: var(--color-ink-black);
+  font-weight: var(--font-weight-black);
+  font-size: var(--text-body);
+}
+
+.social-verified {
+  font-size: var(--text-body-sm);
+  font-weight: var(--font-weight-black);
+  color: var(--color-spotlight-magenta);
+  text-transform: uppercase;
+}
+
+.social-note {
+  font-size: 13px;
+  color: var(--color-steel-gray);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.social-open-btn {
+  height: 36px;
+  margin-top: auto;
+  align-self: flex-start;
+}
+
 .prefill-table {
   display: flex;
   flex-direction: column;
